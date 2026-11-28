@@ -1,6 +1,7 @@
 // Page bodies, ported from build() in tools/build_site.py. Each function returns { path, title, desc, hero, og, body }.
 import { assetV, C, Page, WA, WA_BASE, waMark, IG, SITE, ORG_ID, cleanPath, waGlyph, split, planLink, crumbs, beats, photoHero, shareBtn, pageHead, crumbBar, band, intro, why, rustPanel, chips, faq, cta, tripCard, countryFlag, destCard, placeCard, gcard, ico, igStrip, srcsetFor } from "./site.js";
 import GUIDE_WA from "../data/guide-whatsapp.json";
+import IMGS from "../data/img-sizes.json";
 
 import hero from "../components/home/00-hero.html?raw";
 import hotelNames from "../components/home/01-hotel-names.html?raw";
@@ -265,6 +266,13 @@ export function guidesIndex() {
 // The "Last checked" date shown on every guide, and used as dateModified in its Article markup.
 const GUIDE_CHECKED = ["2026-11-14", "14 November 2026"];
 
+const GUIDE_PHOTOS = {
+  sarajevo: { section: "Things to do in Sarajevo", alt: "The wooden Sebilj fountain in Baščaršija with a minaret and hills behind it" },
+  malta: { section: "Things to do", alt: "Valletta’s limestone skyline and sea walls above the harbour at sunset" },
+  "new-york": { section: "The best views", alt: "Lower Manhattan’s skyline across still water at dawn" },
+  phuket: { section: "Island trips and adventure", alt: "Traditional wooden longtail boats on a beach in Phuket province" },
+};
+
 export function guidePage(slug) {
   const g = C.GUIDES.find((x) => x.slug === slug);
   const gb = C.GUIDE_BODY[slug];
@@ -276,9 +284,16 @@ export function guidePage(slug) {
   const note = `<div class="saved-note rv">${IG}<span>Saved this on Instagram? Here's the full guide.</span><a href="https://www.instagram.com/sapharatravel/">@sapharatravel</a></div>`;
   let body = head + crumbBar(pg, [["Guides", "guides/index.html"], [g.name, `guides/${slug}.html`]]);
   body += band("white", note + '<div class="intro" style="margin-top:var(--s-40)"><h2 class="display d-l">' + beats(["Quick facts."]) + "</h2><p>" + g.line + '</p></div><dl class="facts rv" style="margin-top:var(--intro-content)">' + gb.facts.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join("") + "</dl>");
+  const photo = GUIDE_PHOTOS[slug];
   let prose = '<div class="prose">';
   for (const [h, p, items] of gb.sections) {
-    prose += `<h2>${h}</h2>` + (p ? `<p>${p}</p>` : "") + (items.length ? '<ul class="list">' + items.map(([a, c]) => `<li><b>${a}</b>${c ? ": " + c : ""}</li>`).join("") + "</ul>" : "");
+    prose += `<h2>${h}</h2>` + (p ? `<p>${p}</p>` : "");
+    if (h === photo?.section) {
+      const name = `guides/editorial-${slug}.webp`;
+      const { full, h: height } = IMGS.photos[name];
+      prose += `<img class="guide-editorial-photo" src="${pg.img(name)}" alt="${photo.alt}" width="${full}" height="${height}" loading="lazy" decoding="async">`;
+    }
+    prose += items.length ? '<ul class="list">' + items.map(([a, c]) => `<li><b>${a}</b>${c ? ": " + c : ""}</li>`).join("") + "</ul>" : "";
   }
   prose += '<p class="small-print">Details change, so check opening times, menus and halal status before you travel.</p></div>';
   const side = `<div class="sticky-col"><p class="updated">Last checked: ${GUIDE_CHECKED[1]}</p><div class="actions" style="margin-top:var(--s-24);flex-direction:column;align-items:flex-start">${split("Plan this trip", planLink(pg))}${GUIDE_WA[slug] ? `<a class="textlink" href="https://api.whatsapp.com/send?text=${encodeURIComponent(GUIDE_WA[slug])}" target="_blank" rel="noopener">${waGlyph()}Send this guide to my WhatsApp <span aria-hidden="true">→</span></a>` : `<a class="textlink" href="${waMark("guide")}">${waGlyph()}Get this guide on WhatsApp <span aria-hidden="true">→</span></a>`}</div></div>`;
