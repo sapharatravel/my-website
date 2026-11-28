@@ -320,9 +320,8 @@ export function guidePage(slug) {
   // 22 Nov 2026: own hero set (guide-hero-*, tools/images/crisp.cjs), landscape on desktop and a 9:16 crop on phones, instead of the 4:5 card photo stretched full width.
   const kind = g.label.startsWith("Halal") ? "A halal food guide." : "A Muslim-friendly guide.";
   const head = photoHero(pg, "guide-hero-" + g.img.replace(/^guide-|\.webp$/g, ""), `A view from our trip to ${g.name}`, [g.name + ".", kind], g.line, null, "", 6.3, shareBtn());
-  const note = `<div class="saved-note rv">${IG}<span>Saved this on Instagram? Here's the full guide.</span><a href="https://www.instagram.com/sapharatravel/">@sapharatravel</a></div>`;
   let body = head + crumbBar(pg, [["Guides", "guides/index.html"], [g.name, `guides/${slug}.html`]]);
-  body += band("white after-head", note + '<div class="intro" style="margin-top:var(--s-40)"><h2 class="display d-l">' + beats(["Quick facts."]) + "</h2><p>" + g.line + '</p></div><dl class="facts rv" style="margin-top:var(--intro-content)">' + gb.facts.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join("") + "</dl>");
+  body += band("white after-head", '<div class="intro"><h2 class="display d-l">' + beats(["Quick facts."]) + "</h2><p>" + g.line + '</p></div><dl class="facts rv" style="margin-top:var(--intro-content)">' + gb.facts.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join("") + "</dl>");
   const { headline, food, activities } = GUIDE_DETAILS[slug];
   const sections = [
     ["Where to stay", "Where to stay"],
