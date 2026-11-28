@@ -31,7 +31,7 @@
       "title": "New York",
       "t": "23cqi",
       "img": "guide-nyc.webp",
-      "line": "Where to stay, where we ate halal from Brooklyn to Manhattan, things to do and where to pray.",
+      "line": "Where to stay, halal food from Brooklyn to Manhattan, the best views, a week's plan and where to pray.",
       "card": "Where we ate in Brooklyn and Manhattan."
     },
     {
@@ -1304,7 +1304,7 @@
   "WA_PATH": "<path fill=\"currentColor\" d=\"M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z\"/>",
   "DESC_OVERRIDES": {
     "destinations/makkah-and-madinah.html": "Umrah hotels in Makkah and Madinah, chosen for the walk to the Haram and who's travelling. Driver and ziyarah contacts too. We don't book Umrah flights.",
-    "guides/new-york.html": "Where to stay in New York, the halal places we ate at from Brooklyn to Manhattan, things to do and where to pray, from our own trip.",
+    "guides/new-york.html": "Where to stay in New York, halal food from Brooklyn to Manhattan, the best views, a week's plan and where to pray, from the itineraries we plan.",
     "cookies.html": "This website doesn't use cookies, so there's nothing to accept or decline. If that ever changes, this page will say so first.",
     "destinations/zanzibar.html": "Zanzibar beach resorts and Stone Town stays, about 13 hours from Manchester with one stop. We check the food, alcohol and privacy at each resort for you.",
     "destinations/doha.html": "Desert, sea and some of the best hotels in the Gulf, about seven hours direct from Manchester. City and beach hotels in Doha, looked after on WhatsApp.",
@@ -2034,24 +2034,24 @@
           "Plenty, across all five boroughs"
         ],
         [
-          "Mosque",
-          "Islamic Cultural Center of New York, Manhattan"
+          "Mosques",
+          "Masjid Manhattan downtown, and the Islamic Cultural Center uptown"
         ],
         [
           "Getting around",
-          "Subway, walking and the odd cab"
+          "Subway and walking; taxis are slower in traffic"
         ],
         [
-          "Suits",
-          "Couples, families and first-timers"
+          "Tipping",
+          "About 15 to 20% in restaurants and cafes"
         ],
         [
           "When to go",
           "Spring and autumn"
         ],
         [
-          "Budget",
-          "Plan for city prices"
+          "Suits",
+          "Couples, families, friends and first-timers"
         ],
         [
           "Last checked",
@@ -2064,16 +2064,16 @@
           "",
           [
             [
+              "Lower Manhattan",
+              "near the Brooklyn Bridge, Wall Street and the 9/11 Memorial, and quieter at night"
+            ],
+            [
               "Midtown Manhattan",
               "central, close to Times Square, Fifth Avenue and Central Park"
             ],
             [
-              "Lower Manhattan",
-              "quieter at night, near the 9/11 Memorial and the Brooklyn Bridge"
-            ],
-            [
               "Brooklyn",
-              "skyline views, a local feel and several of the halal places below"
+              "skyline views, a local feel and plenty of halal food"
             ]
           ]
         ],
@@ -2082,12 +2082,8 @@
           "A starting point, not a halal list. We check food, pools and alcohol with the hotel for you before we book.",
           [
             [
-              "The Langham, New York, Fifth Avenue",
-              "Midtown"
-            ],
-            [
-              "Park Hyatt New York",
-              "Midtown"
+              "Moxy NYC Downtown",
+              "Lower Manhattan"
             ],
             [
               "Arlo Midtown",
@@ -2102,15 +2098,51 @@
               "Midtown"
             ],
             [
+              "The Langham, New York, Fifth Avenue",
+              "Midtown"
+            ],
+            [
               "The William Vale",
               "Brooklyn"
             ]
           ]
         ],
         [
-          "Brunch and cafes",
-          "Places we ate at that are listed as halal. Opening times, menus and halal status change, so check before you go.",
+          "Breakfast and bagels",
+          "Not every breakfast spot is halal, so check, or go for veggie, fish or egg options.",
           [
+            [
+              "Liberty Bagels",
+              "Wall Street and Midtown"
+            ],
+            [
+              "Tompkins Square Bagels",
+              "East Village"
+            ],
+            [
+              "Pop Up Bagels",
+              "SoHo"
+            ],
+            [
+              "Leon's Bagels",
+              "Brooklyn"
+            ],
+            [
+              "Clinton St. Baking Company",
+              "East Village, book ahead"
+            ],
+            [
+              "Sarabeth's",
+              "Central Park South"
+            ],
+            [
+              "Sunday in Brooklyn",
+              "Williamsburg, book ahead"
+            ],
+            [
+              "Cafe Leon Dore",
+              "Lower Manhattan"
+            ],
             [
               "Atelier December, Brooklyn",
               "brunch: try the pistachio pancake"
@@ -2126,9 +2158,75 @@
           ]
         ],
         [
-          "Dinner",
+          "Coffee and sweet things",
           "",
           [
+            [
+              "Qahwah House",
+              "Yemeni coffee"
+            ],
+            [
+              "Levain Bakery",
+              "the famous cookies"
+            ],
+            [
+              "Grace Street",
+              "Koreatown"
+            ],
+            [
+              "Cha Cha Matcha",
+              "Flatiron"
+            ],
+            [
+              "Manjul",
+              "SoHo"
+            ]
+          ]
+        ],
+        [
+          "Halal lunch and dinner",
+          "Places listed as halal. Opening times, menus and halal status change, so check before you go.",
+          [
+            [
+              "The Halal Guys",
+              "the original cart, Midtown"
+            ],
+            [
+              "Adel's Famous Halal Food",
+              "the cart near Radio City"
+            ],
+            [
+              "212 Steakhouse",
+              "Midtown"
+            ],
+            [
+              "Guac Time",
+              "Mexican, Manhattan"
+            ],
+            [
+              "Namkeen",
+              "Nashville hot chicken"
+            ],
+            [
+              "Qanoon",
+              "Palestinian"
+            ],
+            [
+              "Al Badawi",
+              "Palestinian, Brooklyn"
+            ],
+            [
+              "Burger Mania",
+              "Times Square"
+            ],
+            [
+              "Halal N Out",
+              "Brooklyn"
+            ],
+            [
+              "The Munchies",
+              "Brooklyn"
+            ],
             [
               "Miraj Grill, Manhattan",
               "Persian grill and family platters"
@@ -2152,50 +2250,176 @@
           ]
         ],
         [
-          "Things to do",
-          "",
+          "Also on our list",
+          "Not all of these are halal, so ask, or choose vegetarian and seafood options.",
           [
             [
-              "Central Park",
-              "walk or hire bikes"
+              "Joe's Pizza",
+              "a classic New York slice"
             ],
+            [
+              "Bubby's",
+              "Tribeca, book ahead"
+            ],
+            [
+              "Top Thai",
+              "West Village"
+            ],
+            [
+              "Butter",
+              "West Village"
+            ],
+            [
+              "Nusret",
+              "Midtown"
+            ],
+            [
+              "Blue Hour",
+              "Brooklyn"
+            ],
+            [
+              "Birria LES",
+              "Lower East Side"
+            ]
+          ]
+        ],
+        [
+          "Things to do",
+          "Book attraction tickets online to skip the queues.",
+          [
             [
               "Brooklyn Bridge",
-              "walk across at sunset, then DUMBO for the skyline"
+              "walk across at sunrise or sunset"
             ],
             [
-              "Top of the Rock or Edge",
-              "views over the city"
+              "Brooklyn Bridge Park and DUMBO",
+              "the best views of Manhattan"
             ],
             [
-              "The Met",
-              "including its Islamic art galleries"
-            ],
-            [
-              "Staten Island Ferry",
-              "free, with views of the Statue of Liberty"
-            ],
-            [
-              "9/11 Memorial",
+              "Wall Street",
               ""
             ],
             [
-              "The High Line and Chelsea Market",
+              "9/11 Memorial and the Oculus",
               ""
+            ],
+            [
+              "One World Observatory",
+              "views from the top of the Freedom Tower"
+            ],
+            [
+              "Central Park",
+              "an hour or two just strolling, with snacks and a book"
+            ],
+            [
+              "Flatiron Building",
+              ""
+            ],
+            [
+              "American Museum of Natural History",
+              ""
+            ],
+            [
+              "Empire State Building",
+              "the observatory"
             ],
             [
               "Grand Central Terminal",
               ""
             ],
             [
+              "The High Line, Chelsea Market and Hudson Yards",
+              ""
+            ],
+            [
+              "Staten Island Ferry",
+              "free, with views of the Statue of Liberty"
+            ],
+            [
               "Times Square",
-              "best seen at night"
+              "best in the evening, after dinner"
+            ],
+            [
+              "Chinatown and SoHo",
+              "markets, snacks, shopping and galleries"
+            ],
+            [
+              "Radio City",
+              "for a photo"
+            ],
+            [
+              "Yankee Stadium",
+              "catch a baseball game in season"
+            ],
+            [
+              "Trader Joe's, Whole Foods and a bodega",
+              "for American snacks"
+            ]
+          ]
+        ],
+        [
+          "The best views",
+          "You don't need to do them all. Pick one or two and go at sunset.",
+          [
+            [
+              "Edge",
+              "Hudson Yards"
+            ],
+            [
+              "Summit One Vanderbilt",
+              "Midtown"
+            ],
+            [
+              "Empire State Building",
+              ""
+            ],
+            [
+              "One World Observatory",
+              ""
+            ],
+            [
+              "Brooklyn Bridge",
+              "free"
+            ]
+          ]
+        ],
+        [
+          "A week in New York",
+          "How we'd plan it. Mix the days up to suit the weather and how you feel, and keep any bookings in mind.",
+          [
+            [
+              "Day 1",
+              "arrive, then an evening walk in Brooklyn Bridge Park and across the bridge"
+            ],
+            [
+              "Day 2",
+              "sunrise on the Brooklyn Bridge, Wall Street, the 9/11 Memorial, One World Observatory and DUMBO"
+            ],
+            [
+              "Day 3",
+              "the Flatiron, Central Park, the Natural History Museum and the Empire State Building"
+            ],
+            [
+              "Day 4",
+              "Edge, Grand Central, the High Line, the Staten Island Ferry and Times Square at night"
+            ],
+            [
+              "Day 5",
+              "Chinatown, SoHo, Jumu'ah at Masjid Manhattan and Summit One Vanderbilt"
+            ],
+            [
+              "Day 6",
+              "Chelsea Market, Hudson Yards and sunset from Edge"
+            ],
+            [
+              "Day 7",
+              "breakfast in Williamsburg, one last walk in Brooklyn Bridge Park and a final slice"
             ]
           ]
         ],
         [
           "Where to pray",
-          "The Islamic Cultural Center of New York, on Third Avenue at 96th Street, is the city's best-known mosque. There are many more across the boroughs, so a prayer app helps with times, qibla and the nearest masjid.",
+          "Masjid Manhattan, downtown, is handy for Jumu'ah if you're staying in Lower Manhattan. The Islamic Cultural Center of New York, on Third Avenue at 96th Street, is the city's best-known mosque. A prayer app helps with times, qibla and the nearest masjid.",
           []
         ],
         [
@@ -2207,16 +2431,32 @@
               "apply online before you fly, it isn't automatic"
             ],
             [
-              "Halal carts",
-              "on street corners all over Manhattan"
+              "Subway",
+              "the quickest and cheapest way around; tap in with a contactless card or your phone, and use Google Maps for routes"
+            ],
+            [
+              "Paying",
+              "most places take card and contactless"
             ],
             [
               "Tipping",
-              "around 18 to 20% is expected in restaurants"
+              "about 15 to 20% in restaurants and cafes, and tip taxi drivers and hotel staff too"
+            ],
+            [
+              "Phone",
+              "free wifi is easy to find, but an eSIM makes life easier"
+            ],
+            [
+              "Safety",
+              "generally safe in busy areas; keep your things close in crowds and avoid quiet, dark streets late at night"
             ],
             [
               "Walking",
-              "you'll do a lot of it, so bring comfortable shoes"
+              "you'll do a lot of it, so take it slow"
+            ],
+            [
+              "Spring weather",
+              "changes quickly, so pack a light jacket and an umbrella"
             ]
           ]
         ]
