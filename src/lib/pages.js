@@ -1,5 +1,5 @@
 // Page bodies, ported from build() in tools/build_site.py. Each function returns { path, title, desc, hero, og, body }.
-import { assetV, C, Page, WA, WA_BASE, waMark, IG, SITE, ORG_ID, cleanPath, waGlyph, split, planLink, crumbs, beats, photoHero, shareBtn, pageHead, crumbBar, band, intro, why, rustPanel, chips, faq, cta, tripCard, countryFlag, destCard, placeCard, gcard, ico, igStrip, srcsetFor } from "./site.js";
+import { assetV, C, Page, WA, WA_BASE, waMark, IG, SITE, ORG_ID, cleanPath, esc, waGlyph, split, planLink, crumbs, beats, photoHero, shareBtn, pageHead, crumbBar, band, intro, why, rustPanel, chips, faq, cta, tripCard, countryFlag, destCard, placeCard, gcard, ico, igStrip, srcsetFor } from "./site.js";
 import GUIDE_WA from "../data/guide-whatsapp.json";
 import IMGS from "../data/img-sizes.json";
 
@@ -267,10 +267,26 @@ export function guidesIndex() {
 const GUIDE_CHECKED = ["2026-11-14", "14 November 2026"];
 
 const GUIDE_PHOTOS = {
-  sarajevo: { section: "Things to do in Sarajevo", alt: "The wooden Sebilj fountain in Baščaršija with a minaret and hills behind it" },
-  malta: { section: "Things to do", alt: "Valletta’s limestone skyline and sea walls above the harbour at sunset" },
-  "new-york": { section: "The best views", alt: "Lower Manhattan’s skyline across still water at dawn" },
-  phuket: { section: "Island trips and adventure", alt: "Traditional wooden longtail boats on a beach in Phuket province" },
+  sarajevo: {
+    "Where to eat in Sarajevo": ["sarajevo-cevapi", "Grilled ćevapi with chopped onions and somun flatbread on a metal plate", "Ćevapi with somun in Baščaršija."],
+    "Things to do in Sarajevo": ["sarajevo", "The wooden Sebilj fountain with a minaret and hills behind it", "The Sebilj fountain in Sarajevo’s old market square."],
+    "Mostar and nearby": ["sarajevo-mostar", "The stone arch of Stari Most above green water between the banks of Mostar", "Stari Most crosses the Neretva in Mostar’s old town."],
+  },
+  malta: {
+    "Where to eat": ["malta-pastizzi", "A flaky golden pastry held up against the Sliema waterfront", "A pastizz, the traditional Maltese pastry."],
+    "Things to do": ["malta", "Valletta’s limestone skyline and sea walls above calm water at sunset", "Valletta’s fortified peninsula at sunset."],
+    "Gozo and Comino": ["malta-comino", "Boats in turquoise water between the rocky shores of Comino’s Blue Lagoon", "The Blue Lagoon off Comino."],
+  },
+  "new-york": {
+    "Breakfast and bagels": ["new-york-bagel", "Sliced bagels and a bowl of cream cheese photographed from above", "Bagels and cream cheese, a New York breakfast staple."],
+    "The best views": ["new-york", "Lower Manhattan’s skyline across still water at dawn", "Lower Manhattan seen from across the water at dawn."],
+    "A week in New York": ["new-york-central-park", "Snow on the ornate rail of Bow Bridge with Manhattan buildings beyond the lake", "Bow Bridge in Central Park in winter."],
+  },
+  phuket: {
+    "Local Thai halal food": ["phuket-massaman", "Massaman curry with jasmine rice and a lime wedge", "Massaman curry with jasmine rice."],
+    "Island trips and adventure": ["phuket", "Traditional wooden longtail boats on a beach in Phuket province", "Longtail boats along the Phuket coast."],
+    "Viewpoints and culture": ["phuket-old-town", "A clock tower above a cream-and-ochre corner building in Phuket Old Town", "Sino-Portuguese architecture in Phuket Old Town."],
+  },
 };
 
 export function guidePage(slug) {
@@ -284,16 +300,18 @@ export function guidePage(slug) {
   const note = `<div class="saved-note rv">${IG}<span>Saved this on Instagram? Here's the full guide.</span><a href="https://www.instagram.com/sapharatravel/">@sapharatravel</a></div>`;
   let body = head + crumbBar(pg, [["Guides", "guides/index.html"], [g.name, `guides/${slug}.html`]]);
   body += band("white", note + '<div class="intro" style="margin-top:var(--s-40)"><h2 class="display d-l">' + beats(["Quick facts."]) + "</h2><p>" + g.line + '</p></div><dl class="facts rv" style="margin-top:var(--intro-content)">' + gb.facts.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join("") + "</dl>");
-  const photo = GUIDE_PHOTOS[slug];
+  const photos = GUIDE_PHOTOS[slug];
   let prose = '<div class="prose">';
   for (const [h, p, items] of gb.sections) {
     prose += `<h2>${h}</h2>` + (p ? `<p>${p}</p>` : "");
-    if (h === photo?.section) {
-      const name = `guides/editorial-${slug}.webp`;
-      const { full, h: height } = IMGS.photos[name];
-      prose += `<img class="guide-editorial-photo" src="${pg.img(name)}" alt="${photo.alt}" width="${full}" height="${height}" loading="lazy" decoding="async">`;
-    }
     prose += items.length ? '<ul class="list">' + items.map(([a, c]) => `<li><b>${a}</b>${c ? ": " + c : ""}</li>`).join("") + "</ul>" : "";
+    const photo = photos?.[h];
+    if (photo) {
+      const [file, alt, caption] = photo;
+      const name = `guides/editorial-${file}.webp`;
+      const { full, h: height } = IMGS.photos[name];
+      prose += `<figure class="guide-editorial"><img class="guide-editorial-photo" src="${pg.img(name)}" alt="${esc(alt)}" width="${full}" height="${height}" loading="lazy" decoding="async"><figcaption>${esc(caption)}</figcaption></figure>`;
+    }
   }
   prose += '<p class="small-print">Details change, so check opening times, menus and halal status before you travel.</p></div>';
   const side = `<div class="sticky-col"><p class="updated">Last checked: ${GUIDE_CHECKED[1]}</p><div class="actions" style="margin-top:var(--s-24);flex-direction:column;align-items:flex-start">${split("Plan this trip", planLink(pg))}${GUIDE_WA[slug] ? `<a class="textlink" href="https://api.whatsapp.com/send?text=${encodeURIComponent(GUIDE_WA[slug])}" target="_blank" rel="noopener">${waGlyph()}Send this guide to my WhatsApp <span aria-hidden="true">→</span></a>` : `<a class="textlink" href="${waMark("guide")}">${waGlyph()}Get this guide on WhatsApp <span aria-hidden="true">→</span></a>`}</div></div>`;

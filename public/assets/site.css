@@ -735,7 +735,10 @@ main { padding-bottom: 0; }
 .prose h2:first-child { margin-top: 0; }
 .prose h3 { font-size: 18px; font-weight: 500; margin: var(--s-32) 0 0; line-height: 1.35; }
 .prose > p, .prose > ul { margin-top: var(--s-16); }
-.guide-editorial-photo { display: block; width: 100%; height: auto; margin-top: var(--s-24); border-radius: var(--r-small); filter: sepia(.12) saturate(.96); }
+.guide-editorial { margin: var(--s-32) 0 0; }
+.guide-editorial-photo { display: block; width: 100%; height: auto; border-radius: var(--r-small); filter: sepia(.12) saturate(.96); }
+.guide-editorial figcaption { margin-top: var(--s-8); color: var(--grey); font-size: .875rem; line-height: 1.45; }
+.prose > .guide-editorial + h2 { margin-top: var(--s-40); }
 .prose > ul:not(.list) { padding-left: 1.2em; } .prose > ul:not(.list) li { margin-top: var(--s-8); max-width: 31em; }
 .prose ul.list { list-style: none; margin: var(--s-24) 0 0; padding: 0; border-top: 1px solid var(--rule); }
 .prose ul.list li { padding: var(--s-12) 0; border-bottom: 1px solid var(--rule); }
