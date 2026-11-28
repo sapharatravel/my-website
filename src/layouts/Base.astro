@@ -19,7 +19,8 @@ const isHome = path === "index.html";
 const ldHtml = noindex ? "" : ldScript([isHome && travelAgencyLd(), isHome && websiteLd(), breadcrumbLd(body, path, canon), ld]);
 // The Plan my trip form (Concept C, 22 Nov 2026) loads its own styles and script, only on pages that have it.
 const planForm = body.includes('id="planForm"');
-const bodyClass = (hero ? "has-hero" : "no-hero") + (path === "index.html" ? " home" : "");
+const isGuide = path.startsWith("guides/") && path !== "guides/index.html";
+const bodyClass = (hero ? "has-hero" : "no-hero") + (isHome ? " home" : "") + (isGuide ? " guide-article" : "");
 const head = `<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
@@ -29,7 +30,7 @@ ${noindex ? '<meta name="robots" content="noindex, nofollow">\n' : ""}
 <meta name="theme-color" content="#F5EFE4">
 <link rel="icon" href="${pg.img("icons/favicon.svg")}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${pg.img("icons/apple-touch-icon.png")}">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Saphara Travel">
+<meta property="og:type" content="${isGuide ? "article" : "website"}"><meta property="og:site_name" content="Saphara Travel">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${canon}"><meta property="og:image" content="https://sapharatravel.co.uk/img/${og}">
 <meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image">
