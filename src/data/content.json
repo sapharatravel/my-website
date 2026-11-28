@@ -1393,19 +1393,23 @@
           [
             [
               "Swissôtel Sarajevo",
-              "Sarajevo"
+              "Sarajevo",
+              "https://www.swissotel.com/hotels/sarajevo/"
             ],
             [
               "Malak Regency Hotel",
-              "Ilidža"
+              "Ilidža",
+              "https://www.malakregency.com/en/malak-regency-hotel"
             ],
             [
               "Hotel Hills Sarajevo",
-              "Ilidža"
+              "Ilidža",
+              "https://hotelhills.ba/"
             ],
             [
               "Courtyard by Marriott Sarajevo",
-              "Sarajevo"
+              "Sarajevo",
+              "https://www.marriott.com/en-us/hotels/sjjcy-courtyard-sarajevo/overview/"
             ],
             [
               "Residence 33",
@@ -1413,11 +1417,13 @@
             ],
             [
               "Hotel Mepas",
-              "Mostar"
+              "Mostar",
+              "https://mepas-hotel.ba/en/"
             ],
             [
               "Eden Hotel",
-              "Mostar"
+              "Mostar",
+              "https://edenhotelspa.com/v2/"
             ]
           ]
         ],
@@ -1818,27 +1824,33 @@
           [
             [
               "Hilton Malta",
-              "St Julian's"
+              "St Julian's",
+              "https://www.hilton.com/en/hotels/mlahitw-hilton-malta/"
             ],
             [
               "InterContinental Malta",
-              "St Julian's"
+              "St Julian's",
+              "https://malta.intercontinental.com/"
             ],
             [
               "Hyatt Regency Malta",
-              "St Julian's"
+              "St Julian's",
+              "https://www.hyatt.com/hyatt-regency/en-US/mlarm-hyatt-regency-malta"
             ],
             [
               "Solana Hotel & Spa",
-              "Mellieħa"
+              "Mellieħa",
+              "https://www.solanahotel.com.mt/"
             ],
             [
               "Radisson Blu Resort & Spa, Golden Sands",
-              "Golden Bay"
+              "Golden Bay",
+              "https://www.radissonhotels.com/en-us/hotels/radisson-blu-resort-malta-spa"
             ],
             [
               "db Seabank Resort + Spa",
-              "Mellieħa Bay"
+              "Mellieħa Bay",
+              "https://www.dbhotelsresorts.com/en/Hotels/db-Seabank"
             ]
           ]
         ],
@@ -2083,27 +2095,33 @@
           [
             [
               "Moxy NYC Downtown",
-              "Lower Manhattan"
+              "Lower Manhattan",
+              "https://www.marriott.com/en-us/hotels/nycof-moxy-nyc-downtown/overview/"
             ],
             [
               "Arlo Midtown",
-              "Midtown"
+              "Midtown",
+              "https://arlohotels.com/midtown/"
             ],
             [
               "citizenM New York Times Square",
-              "Midtown"
+              "Midtown",
+              "https://www.marriott.com/en-us/hotels/nyczt-citizenm-new-york-times-square/overview/"
             ],
             [
               "Hyatt Centric Times Square",
-              "Midtown"
+              "Midtown",
+              "https://www.hyatt.com/hyatt-centric/en-US/nycts-hyatt-centric-times-square"
             ],
             [
               "The Langham, New York, Fifth Avenue",
-              "Midtown"
+              "Midtown",
+              "https://www.langhamhotels.com/en/the-langham/new-york/"
             ],
             [
               "The William Vale",
-              "Brooklyn"
+              "Brooklyn",
+              "https://www.thewilliamvale.com/brooklyn-hotel/"
             ]
           ]
         ],
@@ -2526,43 +2544,53 @@
           [
             [
               "Keemala",
-              "Kamala"
+              "Kamala",
+              "https://www.keemala.com/"
             ],
             [
               "The Naka Phuket",
-              "Kamala"
+              "Kamala",
+              "https://www.thenakaphuket.com/"
             ],
             [
               "Angsana Laguna Phuket",
-              "Bang Tao"
+              "Bang Tao",
+              "https://www.angsana.com/thailand/laguna-phuket"
             ],
             [
               "The Slate",
-              "Nai Yang"
+              "Nai Yang",
+              "https://www.theslatephuket.com/"
             ],
             [
               "Amari Phuket",
-              "Patong"
+              "Patong",
+              "https://www.amari.com/phuket"
             ],
             [
               "Avista Hideaway Phuket Patong",
-              "Patong"
+              "Patong",
+              "https://all.accor.com/hotel/A245/index.en.shtml"
             ],
             [
               "Four Points by Sheraton Phuket Patong Beach",
-              "Patong"
+              "Patong",
+              "https://www.marriott.com/en-us/hotels/hktfp-four-points-phuket-patong-beach-resort/overview/"
             ],
             [
               "Holiday Inn Resort Phuket",
-              "Patong"
+              "Patong",
+              "https://www.ihg.com/holidayinnresorts/hotels/gb/en/phuket/phuth/hoteldetail"
             ],
             [
               "Avista Grande Phuket Karon",
-              "Karon"
+              "Karon",
+              "https://www.avistagrandephuketresort.com/"
             ],
             [
               "Courtyard by Marriott Phuket Town",
-              "Phuket Town"
+              "Phuket Town",
+              "https://www.marriott.com/en-us/hotels/hktct-courtyard-phuket-town/overview/"
             ]
           ]
         ],

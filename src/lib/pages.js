@@ -260,11 +260,34 @@ export function guidesIndex() {
   let body = photoHero(pg, "guide-hero-sarajevo", "Sarajevo from above", ["Field notes.", "From our own trips."], "Our Instagram guides, written up in full: halal food, where to pray, what to see and where to stay. Notes from our own trips: where we ate, prayed and stayed. Opening times and menus change, so check the latest before you go.", "Explore the guides", "", null, split("Explore the guides", "#guide-list")) + crumbBar(pg, [["Guides", "guides/index.html"]]);
   body += band("white after-head", '<h2 class="sr-only">All guides</h2><div class="gcards" id="guide-list">' + C.GUIDES.map((g) => gcard(pg, g)).join("") + "</div>");
   body += band("sand", `<div class="saved-note">${IG}<span>New guides appear on Instagram first.</span><a href="https://www.instagram.com/sapharatravel/">Follow @sapharatravel</a></div>`);
-  return { path: pg.path, title: "Muslim-friendly travel guides | Saphara Travel", desc: "Our guides to halal food, mosques and things to do, written from our own trips and checked before we publish. Sarajevo, Malta and New York.", hero: true, body };
+  return { path: pg.path, title: "Muslim-friendly travel guides | Saphara Travel", desc: "Find halal food, places to pray, hotels and things to do in Sarajevo, Malta, New York and Phuket with Saphara Travel’s destination guides.", hero: true, body };
 }
 
-// The "Last checked" date shown on every guide, and used as dateModified in its Article markup.
-const GUIDE_CHECKED = ["2026-11-14", "14 November 2026"];
+// Keep the visible update date and the Article metadata in sync.
+const GUIDE_UPDATED = ["2026-11-28", "28 November 2026"];
+const GUIDE_DETAILS = {
+  sarajevo: {
+    headline: "Muslim-friendly travel guide to Sarajevo and Mostar",
+    food: "Where to eat in Sarajevo",
+    activities: "Things to do in Sarajevo",
+  },
+  malta: {
+    headline: "Muslim-friendly Malta travel guide",
+    food: "Where to eat",
+    activities: "Things to do",
+  },
+  "new-york": {
+    headline: "Halal food in New York and a 7-day itinerary",
+    food: "Breakfast and bagels",
+    activities: "Things to do",
+  },
+  phuket: {
+    headline: "Muslim-friendly Phuket travel guide",
+    food: "Local Thai halal food",
+    activities: "Island trips and adventure",
+  },
+};
+const guideSectionId = (heading) => heading.toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 const GUIDE_PHOTOS = {
   sarajevo: {
@@ -300,11 +323,27 @@ export function guidePage(slug) {
   const note = `<div class="saved-note rv">${IG}<span>Saved this on Instagram? Here's the full guide.</span><a href="https://www.instagram.com/sapharatravel/">@sapharatravel</a></div>`;
   let body = head + crumbBar(pg, [["Guides", "guides/index.html"], [g.name, `guides/${slug}.html`]]);
   body += band("white", note + '<div class="intro" style="margin-top:var(--s-40)"><h2 class="display d-l">' + beats(["Quick facts."]) + "</h2><p>" + g.line + '</p></div><dl class="facts rv" style="margin-top:var(--intro-content)">' + gb.facts.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join("") + "</dl>");
+  const { headline, food, activities } = GUIDE_DETAILS[slug];
+  const sections = [
+    ["Where to stay", "Where to stay"],
+    ["Hotels we'd look at", "Hotels"],
+    [food, "Food"],
+    [activities, "Things to do"],
+    ["Where to pray", "Where to pray"],
+  ];
+  const jumpLinks = sections.map(([heading, label]) => `<li><a href="#${guideSectionId(heading)}">${label}</a></li>`).join("");
+  const jump = `<nav class="guide-jump" aria-label="In this guide"><p>In this guide</p><ul>${jumpLinks}</ul></nav>`;
   const photos = GUIDE_PHOTOS[slug];
   let prose = '<div class="prose">';
   for (const [h, p, items] of gb.sections) {
-    prose += `<h2>${h}</h2>` + (p ? `<p>${p}</p>` : "");
-    prose += items.length ? '<ul class="list">' + items.map(([a, c]) => `<li><b>${a}</b>${c ? ": " + c : ""}</li>`).join("") + "</ul>" : "";
+    prose += `<h2 id="${guideSectionId(h)}">${h}</h2>` + (p ? `<p>${p}</p>` : "");
+    if (items.length) {
+      const rows = items.map(([name, detail, href]) => {
+        const label = href ? `<a class="guide-reference" href="${esc(href)}">${esc(name)}</a>` : name;
+        return `<li><b>${label}</b>${detail ? ": " + detail : ""}</li>`;
+      });
+      prose += `<ul class="list">${rows.join("")}</ul>`;
+    }
     const photo = photos?.[h];
     if (photo) {
       const [file, alt, caption] = photo;
@@ -314,13 +353,24 @@ export function guidePage(slug) {
     }
   }
   prose += '<p class="small-print">Details change, so check opening times, menus and halal status before you travel.</p></div>';
-  const side = `<div class="sticky-col"><p class="updated">Last checked: ${GUIDE_CHECKED[1]}</p><div class="actions" style="margin-top:var(--s-24);flex-direction:column;align-items:flex-start">${split("Plan this trip", planLink(pg))}${GUIDE_WA[slug] ? `<a class="textlink" href="https://api.whatsapp.com/send?text=${encodeURIComponent(GUIDE_WA[slug])}" target="_blank" rel="noopener">${waGlyph()}Send this guide to my WhatsApp <span aria-hidden="true">→</span></a>` : `<a class="textlink" href="${waMark("guide")}">${waGlyph()}Get this guide on WhatsApp <span aria-hidden="true">→</span></a>`}</div></div>`;
+  const side = `<div class="sticky-col"><p class="updated">Updated <time datetime="${GUIDE_UPDATED[0]}">${GUIDE_UPDATED[1]}</time></p>${jump}<div class="actions" style="margin-top:var(--s-24);flex-direction:column;align-items:flex-start">${split("Plan this trip", planLink(pg))}${GUIDE_WA[slug] ? `<a class="textlink" href="https://api.whatsapp.com/send?text=${encodeURIComponent(GUIDE_WA[slug])}" target="_blank" rel="noopener">${waGlyph()}Send this guide to my WhatsApp <span aria-hidden="true">→</span></a>` : `<a class="textlink" href="${waMark("guide")}">${waGlyph()}Get this guide on WhatsApp <span aria-hidden="true">→</span></a>`}</div></div>`;
   body += band("white continue", `<div class="split-cols">${side}${prose}</div>`);
   body += band("sand", intro(["More guides."]) + '<div class="gcards" style="margin-top:var(--intro-content)">' + C.GUIDES.filter((x) => x.slug !== slug).map((x) => gcard(pg, x)).join("") + "</div>");
-  const label = g.label.charAt(0).toUpperCase() + g.label.slice(1);
-  const title = `${label} ${g.name} | Saphara Travel`.replace("Muslim-friendly guide to", "Muslim-friendly").replace("Halal-friendly guide to food in", "Halal food in");
+  const title = `${headline} | Saphara Travel`;
   const url = SITE + cleanPath(pg.path, "");
-  const ld = { "@type": "Article", headline: title.replace(" | Saphara Travel", ""), description: C.DESC_OVERRIDES[pg.path] ?? g.line, image: `${SITE}/img/guides/${g.img}`, dateModified: GUIDE_CHECKED[0], inLanguage: "en-GB", author: { "@id": ORG_ID, "@type": "Organization", name: "Saphara Travel", url: SITE + "/" }, publisher: { "@id": ORG_ID, "@type": "Organization", name: "Saphara Travel", logo: { "@type": "ImageObject", url: SITE + "/img/icons/icon-512.png" } }, mainEntityOfPage: url };
+  const image = [`${SITE}/img/guides/${g.img}`, ...Object.values(photos).map(([file]) => `${SITE}/img/guides/editorial-${file}.webp`)];
+  const ld = {
+    "@type": "Article",
+    headline,
+    description: C.DESC_OVERRIDES[pg.path] ?? g.line,
+    image,
+    url,
+    dateModified: GUIDE_UPDATED[0],
+    inLanguage: "en-GB",
+    author: { "@id": ORG_ID, "@type": "Organization", name: "Saphara Travel", url: SITE + "/" },
+    publisher: { "@id": ORG_ID, "@type": "Organization", name: "Saphara Travel", logo: { "@type": "ImageObject", url: SITE + "/img/icons/icon-512.png" } },
+    mainEntityOfPage: url,
+  };
   return { path: pg.path, title, desc: g.line, og: `guides/share-${slug}.jpg`, hero: true, body, ld };
 }
 
