@@ -1,5 +1,6 @@
 // Page bodies, ported from build() in tools/build_site.py. Each function returns { path, title, desc, hero, og, body }.
 import { assetV, C, Page, WA, WA_BASE, waMark, IG, SITE, ORG_ID, cleanPath, waGlyph, split, planLink, crumbs, beats, photoHero, shareBtn, pageHead, crumbBar, band, intro, why, rustPanel, chips, faq, cta, tripCard, countryFlag, destCard, placeCard, gcard, ico, igStrip, srcsetFor } from "./site.js";
+import GUIDE_WA from "../data/guide-whatsapp.json";
 
 import hero from "../components/home/00-hero.html?raw";
 import hotelNames from "../components/home/01-hotel-names.html?raw";
@@ -280,7 +281,7 @@ export function guidePage(slug) {
     prose += `<h2>${h}</h2>` + (p ? `<p>${p}</p>` : "") + (items.length ? '<ul class="list">' + items.map(([a, c]) => `<li><b>${a}</b>${c ? ": " + c : ""}</li>`).join("") + "</ul>" : "");
   }
   prose += '<p class="small-print">Details change, so check opening times, menus and halal status before you travel.</p></div>';
-  const side = `<div class="sticky-col"><p class="updated">Last checked: ${GUIDE_CHECKED[1]}</p><div class="actions" style="margin-top:var(--s-24);flex-direction:column;align-items:flex-start">${split("Plan this trip", planLink(pg))}<a class="textlink" href="${waMark("guide")}">${waGlyph()}Get this guide on WhatsApp <span aria-hidden="true">→</span></a></div></div>`;
+  const side = `<div class="sticky-col"><p class="updated">Last checked: ${GUIDE_CHECKED[1]}</p><div class="actions" style="margin-top:var(--s-24);flex-direction:column;align-items:flex-start">${split("Plan this trip", planLink(pg))}${GUIDE_WA[slug] ? `<a class="textlink" href="https://api.whatsapp.com/send?text=${encodeURIComponent(GUIDE_WA[slug])}" target="_blank" rel="noopener">${waGlyph()}Send this guide to my WhatsApp <span aria-hidden="true">→</span></a>` : `<a class="textlink" href="${waMark("guide")}">${waGlyph()}Get this guide on WhatsApp <span aria-hidden="true">→</span></a>`}</div></div>`;
   body += band("white continue", `<div class="split-cols">${side}${prose}</div>`);
   body += band("sand", intro(["More guides."]) + '<div class="gcards" style="margin-top:var(--intro-content)">' + C.GUIDES.filter((x) => x.slug !== slug).map((x) => gcard(pg, x)).join("") + "</div>");
   const label = g.label.charAt(0).toUpperCase() + g.label.slice(1);
