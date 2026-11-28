@@ -914,6 +914,8 @@ html.mm-open, html.mm-open body { overflow: hidden; }
 /* ---------- Round 3 (13 Nov) ---------- */
 :root { --espresso: #000000; }
 .nw, .keep { white-space: nowrap; }
+nb-pair { display: inline; white-space: nowrap; } /* last two words of a heading (keepTogether in src/lib/site.js) */
+@media (max-width: 479px) { nb-pair { white-space: normal; } } /* a joined pair in a display heading can be wider than the phone; text-wrap: balance still avoids a lone last word */
 .mob-only { display: none; }
 @media (max-width: 767px) { .mob-only { display: inline-flex; } }
 /* hotel names strip */
