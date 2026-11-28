@@ -220,7 +220,10 @@ const ENDS = /^<\/(p|li|dd|dt|blockquote|figcaption|h[1-6]|span|a|b|strong|em|sm
 const tieLast = (t) => t.replace(/(\S) +(\S{1,15}\s*)$/, "$1\u00a0$2");
 // In headings, short hyphenated words (flight-inclusive) never split at the hyphen; Safari breaks there otherwise.
 const keepHyphens = (t) => t.replace(/(^|[\s(\u201c"])([A-Za-z]+(?:-[A-Za-z]+)+)(?=[\s.,;:!?)\u201d"\u00a0]|$)/g, (m, pre, w) => (w.length <= 24 ? `${pre}<span class="keep">${w}</span>` : m));
-export const keepTogether = (html) => { const P = html.split(/(<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<textarea[\s\S]*?<\/textarea>|<[^>]*>)/); return P.map((seg, i) => { if (i % 2) return seg; let t = NOBREAK.reduce((x, [a, b]) => x.split(a).join(b), seg); if (ENDS.test(P[i + 1] || "") && t.trim().split(/\s+/).length >= 3) t = tieLast(t); if (/^<(h[1-4]|span class="beat)[\s>]/.test(P[i - 1] || "")) t = keepHyphens(t); return t; }).join(""); };
+// Inside h1 and h2 (any depth; smaller headings and arch titles keep the no-break space) the pair goes in an <nb-pair> element instead (no stylesheet rule targets it, unlike span), so phones under 480px can let it wrap (site.css) and rely on
+// text-wrap: balance; a joined pair in a large display heading is otherwise wider than a 320-414px screen.
+const tieHead = (t) => t.replace(/([^\s<>]+) +([^\s<>]{1,15}\s*)$/, '<nb-pair>$1 $2</nb-pair>');
+export const keepTogether = (html) => { const P = html.split(/(<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<textarea[\s\S]*?<\/textarea>|<[^>]*>)/); let depth = 0; return P.map((seg, i) => { if (i % 2) { if (/^<h[12][\s>]/i.test(seg)) depth++; else if (/^<\/h[12]>/i.test(seg)) depth = Math.max(0, depth - 1); return seg; } let t = NOBREAK.reduce((x, [a, b]) => x.split(a).join(b), seg); const head = depth > 0, tie = ENDS.test(P[i + 1] || "") && t.trim().split(/\s+/).length >= 3; if (tie && !head) t = tieLast(t); if (/^<(h[1-4]|span class="beat)[\s>]/.test(P[i - 1] || "")) t = keepHyphens(t); if (tie && head) t = tieHead(t); return t; }).join(""); };
 export const keepWhatsAppTogether = (html) => keepTogether(html).replace(/(<svg class="wai"[^>]*>(?:(?!<\/svg>)[\s\S])*<\/svg>)\s*(WhatsApp)/g, '<span class="nw">$1$2</span>');
 
 // ---------- page blocks ----------
