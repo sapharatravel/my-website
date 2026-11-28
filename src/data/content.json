@@ -686,6 +686,14 @@
       "guide": "malta",
       "faq": [
         [
+          "Where are the best Muslim-friendly honeymoon destinations?",
+          "The ones couples ask us about most are Zanzibar, the Maldives, the Seychelles, Langkawi, Oman and Dubai. A Muslim-majority country makes halal food easier, but the resort still matters: a beach can be just as private, or just as busy, wherever it is. Tell us your dates, budget and how much privacy you want, and we'll suggest two or three that fit."
+        ],
+        [
+          "How do you check a resort is Muslim-friendly?",
+          "We look at the details, not the marketing: whether the food is halal across the resort or in one restaurant only, where alcohol is served, whether the villa or pool is genuinely private, the swimwear rules, and where you can pray. Then we tell you plainly what we found."
+        ],
+        [
           "Can you arrange a surprise set-up?",
           "Yes. Tell us what you have in mind and we'll ask the hotel and confirm what they can do before you travel."
         ],
@@ -696,6 +704,18 @@
         [
           "Do you only do luxury?",
           "No. We find the right hotel for your budget and tell you honestly what you get for it."
+        ],
+        [
+          "Is all-inclusive worth it if we don't drink?",
+          "Often not. Part of an all-inclusive price covers alcoholic drinks, so for couples who don't drink, half board or breakfast with a few dinners can be better value. We'll price both so you can compare like for like."
+        ],
+        [
+          "Can we have a villa with a private pool?",
+          "Yes. Before we book, we check that it's genuinely private, not overlooked by other villas or a walkway, and confirm it with the hotel."
+        ],
+        [
+          "When should we book our honeymoon?",
+          "As soon as the wedding date is set, especially for school holidays, Eid and the busiest months in the Maldives and Zanzibar. On free cancellation rates there's nothing to pay until closer to your dates."
         ]
       ],
       "cta": [
@@ -1282,7 +1302,7 @@
     "destinations/kuala-lumpur.html": "City hotels, mosques and markets in Malaysia's capital, about 15 hours from Manchester with one stop, and easy to pair with a few days in Langkawi.",
     "destinations/langkawi.html": "Rainforest down to the sea, quiet beaches and pool villas in Langkawi, with Kuala Lumpur on the way. Villas compared like for like before you book.",
     "guides/sarajevo.html": "Where to eat halal, where to pray and what to do in Sarajevo, from our own trip: cafes and desserts, the old town, Gazi Husrev-beg Mosque and more.",
-    "guides/malta.html": "Restaurants with halal menus around Sliema, St Julian's and Msida, the mosque in Paola, and the best of Malta and Gozo, from our own trip."
+    "guides/malta.html": "Restaurants with halal menus around Sliema, St Julian's and Msida, where to stay, the mosque in Paola, and the best of Malta and Gozo, from our own trip."
   },
   "SKYLINE": "<svg class=\"skyline\" viewBox=\"0 0 1440 220\" preserveAspectRatio=\"xMidYMax slice\" aria-hidden=\"true\" focusable=\"false\"><g fill=\"currentColor\"><rect x=\"60\" y=\"150\" width=\"150\" height=\"86\"/><rect x=\"186\" y=\"140\" width=\"120\" height=\"96\"/><rect x=\"204\" y=\"124\" width=\"90\" height=\"112\"/><rect x=\"220\" y=\"110\" width=\"62\" height=\"126\"/><rect x=\"230\" y=\"96\" width=\"42\" height=\"140\"/><path d=\"M234 96V72h34v24Z\"/><path d=\"M306 236V112l5-6h10l5 6v124Z\"/><rect x=\"309\" y=\"98\" width=\"14\" height=\"8\"/><rect x=\"326\" y=\"176\" width=\"46\" height=\"60\"/><path d=\"M402 236v-38a36 36 0 0 1 72 0v38Z\"/><rect x=\"436\" y=\"150\" width=\"4\" height=\"12\"/><circle cx=\"438\" cy=\"148\" r=\"3\"/><path d=\"M382 236V122l4-14 4 14V236Z\"/><rect x=\"379\" y=\"144\" width=\"14\" height=\"4\" rx=\"1\"/><rect x=\"380\" y=\"174\" width=\"12\" height=\"3\" rx=\"1\"/><circle cx=\"386\" cy=\"104\" r=\"2.5\"/><path d=\"M486 236V134l4-14 4 14V236Z\"/><rect x=\"483\" y=\"156\" width=\"14\" height=\"4\" rx=\"1\"/><rect x=\"484\" y=\"186\" width=\"12\" height=\"3\" rx=\"1\"/><circle cx=\"490\" cy=\"116\" r=\"2.5\"/><path d=\"M548 214h92q-8 13-34 13h-26q-24 0-32-13Z\"/><path d=\"M592 212V140l2-2 3 2v72Z\"/><path d=\"M594 140q34 26 40 70h-38Z\"/><path d=\"M590 154q-20 22-30 56h28Z\" opacity=\".85\"/><rect x=\"690\" y=\"172\" width=\"26\" height=\"64\"/><rect x=\"722\" y=\"150\" width=\"30\" height=\"86\"/><rect x=\"758\" y=\"182\" width=\"34\" height=\"54\"/><rect x=\"798\" y=\"128\" width=\"28\" height=\"108\"/><path d=\"M836 236q22-74 0-150h50q-22 76 0 150Z\"/><rect x=\"896\" y=\"160\" width=\"30\" height=\"76\"/><path d=\"M936 236V100q0-44 27-62 27 18 27 62v136Z\"/><rect x=\"961.5\" y=\"8\" width=\"3\" height=\"32\" rx=\"1.5\"/><rect x=\"998\" y=\"140\" width=\"24\" height=\"96\"/><path d=\"M1028 236V104l14-12 14 12v132Z\"/><path d=\"M1066 236V76l14-14 14 14v160Z\"/><path d=\"M1100 236V76l14-14 14 14v160Z\"/><rect x=\"1136\" y=\"120\" width=\"30\" height=\"116\"/><rect x=\"1172\" y=\"154\" width=\"36\" height=\"82\"/><path d=\"M1214 236V112l12-18 12 18v124Z\"/><rect x=\"1246\" y=\"142\" width=\"28\" height=\"94\"/><rect x=\"1280\" y=\"172\" width=\"44\" height=\"64\"/><rect x=\"1330\" y=\"132\" width=\"24\" height=\"104\"/><rect x=\"1360\" y=\"184\" width=\"60\" height=\"52\"/></g><g fill=\"none\" stroke=\"var(--sand-deep)\" stroke-width=\"1.6\" stroke-linecap=\"round\"><path d=\"M72 196v-10a4 4 0 0 1 8 0v10\" /><path d=\"M88 196v-10a4 4 0 0 1 8 0v10\" /><path d=\"M104 196v-10a4 4 0 0 1 8 0v10\" /><path d=\"M120 196v-10a4 4 0 0 1 8 0v10\" /><path d=\"M136 196v-10a4 4 0 0 1 8 0v10\" /><path d=\"M152 196v-10a4 4 0 0 1 8 0v10\" /><path d=\"M168 196v-10a4 4 0 0 1 8 0v10\" /><path d=\"M184 196v-10a4 4 0 0 1 8 0v10\" /><path d=\"M70 172h6\" /><path d=\"M85 172h6\" /><path d=\"M100 172h6\" /><path d=\"M115 172h6\" /><path d=\"M130 172h6\" /><path d=\"M145 172h6\" /><path d=\"M160 172h6\" /><path d=\"M175 172h6\" /><path d=\"M190 172h6\" /><path d=\"M241 86q10-9 20 0\" /><path d=\"M190 162h18M198 150h8\" /><path d=\"M309 120h14\" /><path d=\"M309 132h14\" /><path d=\"M309 144h14\" /><path d=\"M309 156h14\" /><path d=\"M309 168h14\" /><path d=\"M309 180h14\" /><path d=\"M309 192h14\" /><path d=\"M414 220v-12a4 4 0 0 1 8 0v12\" /><path d=\"M430 220v-12a4 4 0 0 1 8 0v12\" /><path d=\"M446 220v-12a4 4 0 0 1 8 0v12\" /><path d=\"M462 220v-12a4 4 0 0 1 8 0v12\" /><path d=\"M694 182h18\" /><path d=\"M694 193h18\" /><path d=\"M694 204h18\" /><path d=\"M694 215h18\" /><path d=\"M694 226h18\" /><path d=\"M726 160h22\" /><path d=\"M726 171h22\" /><path d=\"M726 182h22\" /><path d=\"M726 193h22\" /><path d=\"M726 204h22\" /><path d=\"M726 215h22\" /><path d=\"M726 226h22\" /><path d=\"M762 192h26\" /><path d=\"M762 203h26\" /><path d=\"M762 214h26\" /><path d=\"M762 225h26\" /><path d=\"M802 138h20\" /><path d=\"M802 149h20\" /><path d=\"M802 160h20\" /><path d=\"M802 171h20\" /><path d=\"M802 182h20\" /><path d=\"M802 193h20\" /><path d=\"M802 204h20\" /><path d=\"M802 215h20\" /><path d=\"M802 226h20\" /><path d=\"M839.6 97h42.8\" /><path d=\"M840.25 108h41.5\" /><path d=\"M840.9 119h40.2\" /><path d=\"M841.55 130h38.9\" /><path d=\"M846.2 141h29.6\" /><path d=\"M846.85 152h28.3\" /><path d=\"M847.5 163h27.0\" /><path d=\"M846.85 174h28.3\" /><path d=\"M846.2 185h29.6\" /><path d=\"M841.55 196h38.9\" /><path d=\"M840.9 207h40.2\" /><path d=\"M840.25 218h41.5\" /><path d=\"M839.6 229h42.8\" /><path d=\"M900 168h22\" /><path d=\"M900 178h22\" /><path d=\"M900 188h22\" /><path d=\"M900 198h22\" /><path d=\"M900 208h22\" /><path d=\"M900 218h22\" /><path d=\"M900 228h22\" /><path d=\"M940 88l23-16 23 16\" /><path d=\"M940 106l23-16 23 16\" /><path d=\"M940 124l23-16 23 16\" /><path d=\"M940 142l23-16 23 16\" /><path d=\"M940 160l23-16 23 16\" /><path d=\"M940 178l23-16 23 16\" /><path d=\"M940 196l23-16 23 16\" /><path d=\"M940 214l23-16 23 16\" /><path d=\"M940 232l23-16 23 16\" /><path d=\"M1032 112h20\" /><path d=\"M1032 122h20\" /><path d=\"M1032 132h20\" /><path d=\"M1032 142h20\" /><path d=\"M1032 152h20\" /><path d=\"M1032 162h20\" /><path d=\"M1032 172h20\" /><path d=\"M1032 182h20\" /><path d=\"M1032 192h20\" /><path d=\"M1032 202h20\" /><path d=\"M1032 212h20\" /><path d=\"M1032 222h20\" /><path d=\"M1070 86h20\" /><path d=\"M1070 95h20\" /><path d=\"M1070 104h20\" /><path d=\"M1070 113h20\" /><path d=\"M1070 122h20\" /><path d=\"M1070 131h20\" /><path d=\"M1070 140h20\" /><path d=\"M1070 149h20\" /><path d=\"M1070 158h20\" /><path d=\"M1070 167h20\" /><path d=\"M1070 176h20\" /><path d=\"M1070 185h20\" /><path d=\"M1070 194h20\" /><path d=\"M1070 203h20\" /><path d=\"M1070 212h20\" /><path d=\"M1070 221h20\" /><path d=\"M1104 86h20\" /><path d=\"M1104 95h20\" /><path d=\"M1104 104h20\" /><path d=\"M1104 113h20\" /><path d=\"M1104 122h20\" /><path d=\"M1104 131h20\" /><path d=\"M1104 140h20\" /><path d=\"M1104 149h20\" /><path d=\"M1104 158h20\" /><path d=\"M1104 167h20\" /><path d=\"M1104 176h20\" /><path d=\"M1104 185h20\" /><path d=\"M1104 194h20\" /><path d=\"M1104 203h20\" /><path d=\"M1104 212h20\" /><path d=\"M1104 221h20\" /><path d=\"M1140 129h22\" /><path d=\"M1140 139h22\" /><path d=\"M1140 149h22\" /><path d=\"M1140 159h22\" /><path d=\"M1140 169h22\" /><path d=\"M1140 179h22\" /><path d=\"M1140 189h22\" /><path d=\"M1140 199h22\" /><path d=\"M1140 209h22\" /><path d=\"M1140 219h22\" /><path d=\"M1140 229h22\" /><path d=\"M1176 163h28\" /><path d=\"M1176 173h28\" /><path d=\"M1176 183h28\" /><path d=\"M1176 193h28\" /><path d=\"M1176 203h28\" /><path d=\"M1176 213h28\" /><path d=\"M1176 223h28\" /><path d=\"M1250 151h20\" /><path d=\"M1250 161h20\" /><path d=\"M1250 171h20\" /><path d=\"M1250 181h20\" /><path d=\"M1250 191h20\" /><path d=\"M1250 201h20\" /><path d=\"M1250 211h20\" /><path d=\"M1250 221h20\" /><path d=\"M1334 141h16\" /><path d=\"M1334 151h16\" /><path d=\"M1334 161h16\" /><path d=\"M1334 171h16\" /><path d=\"M1334 181h16\" /><path d=\"M1334 191h16\" /><path d=\"M1334 201h16\" /><path d=\"M1334 211h16\" /><path d=\"M1334 221h16\" /></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".6\"><path d=\"M0 212h540M650 212h790M80 220h300M700 220h400M1180 220h220\" /></g></svg>",
   "TRIP_LINES": {
@@ -1600,6 +1620,28 @@
             [
               "Gozo",
               "the salt pans and the Citadel"
+            ]
+          ]
+        ],
+        [
+          "Where to stay",
+          "If you're searching for a halal hotel in Malta, read the details carefully. Most hotels serve alcohol, and \"halal-friendly\" usually means a halal option on request rather than a halal kitchen, so we ask the hotel directly and tell you what they confirm. Where you stay matters more:",
+          [
+            [
+              "Sliema",
+              "on the seafront, close to several halal menus and the ferry to Valletta"
+            ],
+            [
+              "St Julian's",
+              "livelier, with more restaurants within walking distance"
+            ],
+            [
+              "Valletta",
+              "the capital, for history and the Grand Harbour, quieter at night"
+            ],
+            [
+              "Mellieħa",
+              "in the north, near the sandy beaches and the Gozo ferry"
             ]
           ]
         ],
