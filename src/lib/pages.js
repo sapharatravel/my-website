@@ -1,6 +1,7 @@
 // Page bodies, ported from build() in tools/build_site.py. Each function returns { path, title, desc, hero, og, body }.
-import { assetV, C, Page, WA, WA_BASE, waMark, IG, SITE, ORG_ID, cleanPath, esc, waGlyph, split, planLink, crumbs, beats, photoHero, shareBtn, pageHead, crumbBar, band, intro, why, rustPanel, chips, faq, cta, tripCard, countryFlag, destCard, placeCard, gcard, ico, igStrip, srcsetFor } from "./site.js";
+import { assetV, C, Page, WA, WA_BASE, ARROW, waMark, IG, SITE, ORG_ID, cleanPath, esc, waGlyph, split, planLink, crumbs, beats, photoHero, shareBtn, pageHead, crumbBar, band, intro, why, rustPanel, chips, faq, cta, tripCard, countryFlag, destCard, placeCard, gcard, ico, igStrip, srcsetFor } from "./site.js";
 import GUIDE_WA from "../data/guide-whatsapp.json";
+import GUIDE_HOTELS from "../data/guide-hotels.json";
 import IMGS from "../data/img-sizes.json";
 
 import hero from "../components/home/00-hero.html?raw";
@@ -287,6 +288,7 @@ const GUIDE_DETAILS = {
     activities: "Island trips and adventure",
   },
 };
+const GUIDE_HOTEL_HEADING = "Hotels we'd look at";
 const guideSectionId = (heading) => heading.toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 const GUIDE_PHOTOS = {
@@ -312,6 +314,42 @@ const GUIDE_PHOTOS = {
   },
 };
 
+function guideHotelCards(pg, hotels) {
+  const cards = hotels.map(([name, area, official]) => {
+    const [teaser, description, check] = GUIDE_HOTELS[name] ?? [];
+    const enquiry = WA_BASE + "?text=" + encodeURIComponent(`Salaams, could you help me plan a stay at ${name} in ${area}?`);
+    const officialLink = official
+      ? `<a class="guide-reference" href="${esc(official)}" aria-label="Official site for ${esc(name)}">Official hotel site</a>`
+      : `<a class="textlink" href="${planLink(pg)}">Plan this trip</a>`;
+    return `<details class="guide-hotel">
+      <summary>
+        <span class="guide-hotel-area">${esc(area)}</span>
+        <span class="guide-hotel-name">${esc(name)}</span>
+        ${teaser ? `<span class="guide-hotel-teaser">${esc(teaser)}</span>` : ""}
+        <span class="guide-hotel-more">View details <span class="guide-hotel-arrow">${ARROW}</span></span>
+      </summary>
+      <div class="guide-hotel-detail">
+        ${description ? `<p>${esc(description)}</p>` : ""}
+        ${check ? `<div class="guide-hotel-check"><strong>What we can check</strong><p>${esc(check)}</p></div>` : ""}
+        <div class="guide-hotel-actions">${split("Ask on WhatsApp", enquiry)}${officialLink}</div>
+      </div>
+    </details>`;
+  }).join("");
+
+  return `<div class="guide-hotel-grid">${cards}</div>
+    <dialog class="guide-hotel-dialog" aria-labelledby="guide-hotel-dialog-title">
+      <div class="guide-hotel-dialog-head">
+        <div><p class="guide-hotel-area"></p><h2 id="guide-hotel-dialog-title"></h2></div>
+        <form method="dialog">
+          <button type="submit" class="guide-hotel-close" aria-label="Close hotel details" autofocus>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></svg>
+          </button>
+        </form>
+      </div>
+      <div class="guide-hotel-dialog-body"></div>
+    </dialog>`;
+}
+
 export function guidePage(slug) {
   const g = C.GUIDES.find((x) => x.slug === slug);
   const gb = C.GUIDE_BODY[slug];
@@ -325,7 +363,7 @@ export function guidePage(slug) {
   const { headline, food, activities } = GUIDE_DETAILS[slug];
   const sections = [
     ["Where to stay", "Where to stay"],
-    ["Hotels we'd look at", "Hotels"],
+    [GUIDE_HOTEL_HEADING, "Hotels"],
     [food, "Food"],
     [activities, "Things to do"],
     ["Where to pray", "Where to pray"],
@@ -336,7 +374,9 @@ export function guidePage(slug) {
   let prose = '<div class="prose">';
   for (const [h, p, items] of gb.sections) {
     prose += `<h2 id="${guideSectionId(h)}">${h}</h2>` + (p ? `<p>${p}</p>` : "");
-    if (items.length) {
+    if (h === GUIDE_HOTEL_HEADING) {
+      prose += guideHotelCards(pg, items);
+    } else if (items.length) {
       const rows = items.map(([name, detail, href]) => {
         const label = href ? `<a class="guide-reference" href="${esc(href)}">${esc(name)}</a>` : name;
         return `<li><b>${label}</b>${detail ? ": " + detail : ""}</li>`;

@@ -328,6 +328,41 @@
     });
     if (mq.addEventListener) mq.addEventListener("change", setup); setup();
   })();
+  /* Guide hotels retain native expandable details when modal dialogs are unavailable. */
+  (function () {
+    var grid = document.querySelector(".guide-hotel-grid");
+    var dialog = document.querySelector(".guide-hotel-dialog");
+    if (!grid || !dialog || typeof dialog.showModal !== "function") return;
+
+    var title = dialog.querySelector("h2");
+    var area = dialog.querySelector(".guide-hotel-area");
+    var body = dialog.querySelector(".guide-hotel-dialog-body");
+    var opener;
+    grid.querySelectorAll("summary").forEach(function (summary) {
+      summary.setAttribute("aria-haspopup", "dialog");
+    });
+    grid.addEventListener("click", function (event) {
+      var summary = event.target.closest(".guide-hotel > summary");
+      if (!summary || dialog.open || event.defaultPrevented) return;
+      title.textContent = summary.querySelector(".guide-hotel-name").textContent;
+      area.textContent = summary.querySelector(".guide-hotel-area").textContent;
+      body.replaceChildren(summary.nextElementSibling.cloneNode(true));
+      event.preventDefault();
+      opener = summary;
+      dialog.showModal();
+      dialog.scrollTop = 0;
+    });
+    dialog.addEventListener("close", function () {
+      body.replaceChildren();
+      if (opener) opener.focus({ preventScroll: true });
+    });
+    dialog.addEventListener("click", function (event) {
+      if (event.target !== dialog) return;
+      var box = dialog.getBoundingClientRect();
+      if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) dialog.close();
+    });
+  })();
+
   /* phone and tablet menu: dialog sheet, Escape closes, focus stays inside */
   (function () {
     var btn = document.getElementById("mbtn"), m = document.getElementById("mmenu"); if (!btn || !m) return;
