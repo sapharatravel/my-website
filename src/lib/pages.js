@@ -285,7 +285,7 @@ const GUIDE_PHOTOS = {
   phuket: {
     "Local Thai halal food": ["phuket-massaman", "Massaman curry with jasmine rice and a lime wedge", "Massaman curry with jasmine rice."],
     "Island trips and adventure": ["phuket", "Traditional wooden longtail boats on a beach in Phuket province", "Longtail boats along the Phuket coast."],
-    "Viewpoints and culture": ["phuket-old-town", "A row of colourful historic shophouses in Phuket Old Town", "Sino-Portuguese shophouses in Phuket Old Town."],
+    "Viewpoints and culture": ["phuket-old-town", "A clock tower above a cream-and-ochre corner building in Phuket Old Town", "Sino-Portuguese architecture in Phuket Old Town."],
   },
 };
 
