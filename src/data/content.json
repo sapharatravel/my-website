@@ -9,7 +9,7 @@
       "title": "Sarajevo",
       "t": "24cqi",
       "img": "guide-sarajevo.webp",
-      "line": "Halal food, mosques, cafes and a sunset view over the city, from our own trip.",
+      "line": "Halal food, mosques and where to stay in Sarajevo and Mostar, plus day trips and a suggested route, from our own trip.",
       "card": "Halal food, mosques and cafes, from our own trip."
     },
     {
@@ -20,7 +20,7 @@
       "title": "Malta",
       "t": "37cqi",
       "img": "guide-malta.webp",
-      "line": "Restaurants with halal menus, the mosque in Paola and highlights of Malta and Gozo.",
+      "line": "Where to stay, halal menus, the mosque in Paola and the best of Malta, Gozo and Comino.",
       "card": "Halal menus, the mosque in Paola, and Gozo."
     },
     {
@@ -31,8 +31,19 @@
       "title": "New York",
       "t": "23cqi",
       "img": "guide-nyc.webp",
-      "line": "Where we ate in Brooklyn, Manhattan and beyond, at places listed as halal.",
+      "line": "Where to stay, where we ate halal from Brooklyn to Manhattan, things to do and where to pray.",
       "card": "Where we ate in Brooklyn and Manhattan."
+    },
+    {
+      "slug": "phuket",
+      "name": "Phuket",
+      "flag": "th",
+      "label": "Muslim-friendly guide to",
+      "title": "Phuket",
+      "t": "30cqi",
+      "img": "guide-phuket.webp",
+      "line": "Where to stay, halal food from Patong to Phuket Town, island trips and the best viewpoints.",
+      "card": "Halal food, island trips and viewpoints."
     }
   ],
   "DESTS": [
@@ -1293,7 +1304,7 @@
   "WA_PATH": "<path fill=\"currentColor\" d=\"M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3Z\"/>",
   "DESC_OVERRIDES": {
     "destinations/makkah-and-madinah.html": "Umrah hotels in Makkah and Madinah, chosen for the walk to the Haram and who's travelling. Driver and ziyarah contacts too. We don't book Umrah flights.",
-    "guides/new-york.html": "Where we ate in New York, from Brooklyn to Manhattan, at places listed as halal: our own picks from our own trip, with the details to check before you go.",
+    "guides/new-york.html": "Where to stay in New York, the halal places we ate at from Brooklyn to Manhattan, things to do and where to pray, from our own trip.",
     "cookies.html": "This website doesn't use cookies, so there's nothing to accept or decline. If that ever changes, this page will say so first.",
     "destinations/zanzibar.html": "Zanzibar beach resorts and Stone Town stays, about 13 hours from Manchester with one stop. We check the food, alcohol and privacy at each resort for you.",
     "destinations/doha.html": "Desert, sea and some of the best hotels in the Gulf, about seven hours direct from Manchester. City and beach hotels in Doha, looked after on WhatsApp.",
@@ -1301,8 +1312,9 @@
     "destinations/oman.html": "Mountains, wadis and a calm coastline, with Muscat's mosques and souqs close by. Hotels in Oman, about seven hours direct from Manchester to Muscat.",
     "destinations/kuala-lumpur.html": "City hotels, mosques and markets in Malaysia's capital, about 15 hours from Manchester with one stop, and easy to pair with a few days in Langkawi.",
     "destinations/langkawi.html": "Rainforest down to the sea, quiet beaches and pool villas in Langkawi, with Kuala Lumpur on the way. Villas compared like for like before you book.",
-    "guides/sarajevo.html": "Where to eat halal, where to pray and what to do in Sarajevo, from our own trip: cafes and desserts, the old town, Gazi Husrev-beg Mosque and more.",
-    "guides/malta.html": "Restaurants with halal menus around Sliema, St Julian's and Msida, where to stay, the mosque in Paola, and the best of Malta and Gozo, from our own trip."
+    "guides/sarajevo.html": "Where to stay, eat halal and pray in Sarajevo and Mostar, plus day trips, a suggested route and what to try, from our own trip.",
+    "guides/malta.html": "Where to stay, hotels, halal food around Sliema and St Julian's, things to do, Gozo and Comino, and the mosque in Paola, from our own trip.",
+    "guides/phuket.html": "Where to stay in Phuket, halal food from Patong to Phuket Town and Rawai, island trips, viewpoints and night markets, with the details to check before you go."
   },
   "SKYLINE": "<svg class=\"skyline\" viewBox=\"0 0 1440 220\" preserveAspectRatio=\"xMidYMax slice\" aria-hidden=\"true\" focusable=\"false\"><g fill=\"currentColor\"><rect x=\"60\" y=\"150\" width=\"150\" height=\"86\"/><rect x=\"186\" y=\"140\" width=\"120\" height=\"96\"/><rect x=\"204\" y=\"124\" width=\"90\" height=\"112\"/><rect x=\"220\" y=\"110\" width=\"62\" height=\"126\"/><rect x=\"230\" y=\"96\" width=\"42\" height=\"140\"/><path d=\"M234 96V72h34v24Z\"/><path d=\"M306 236V112l5-6h10l5 6v124Z\"/><rect x=\"309\" y=\"98\" width=\"14\" height=\"8\"/><rect x=\"326\" y=\"176\" width=\"46\" height=\"60\"/><path d=\"M402 236v-38a36 36 0 0 1 72 0v38Z\"/><rect x=\"436\" y=\"150\" width=\"4\" height=\"12\"/><circle cx=\"438\" cy=\"148\" r=\"3\"/><path d=\"M382 236V122l4-14 4 14V236Z\"/><rect x=\"379\" y=\"144\" width=\"14\" height=\"4\" rx=\"1\"/><rect x=\"380\" y=\"174\" width=\"12\" height=\"3\" rx=\"1\"/><circle cx=\"386\" cy=\"104\" r=\"2.5\"/><path d=\"M486 236V134l4-14 4 14V236Z\"/><rect x=\"483\" y=\"156\" width=\"14\" height=\"4\" rx=\"1\"/><rect x=\"484\" y=\"186\" width=\"12\" height=\"3\" rx=\"1\"/><circle cx=\"490\" cy=\"116\" r=\"2.5\"/><path d=\"M548 214h92q-8 13-34 13h-26q-24 0-32-13Z\"/><path d=\"M592 212V140l2-2 3 2v72Z\"/><path d=\"M594 140q34 26 40 70h-38Z\"/><path d=\"M590 154q-20 22-30 56h28Z\" opacity=\".85\"/><rect x=\"690\" y=\"172\" width=\"26\" height=\"64\"/><rect x=\"722\" y=\"150\" width=\"30\" height=\"86\"/><rect x=\"758\" y=\"182\" width=\"34\" height=\"54\"/><rect x=\"798\" y=\"128\" width=\"28\" height=\"108\"/><path d=\"M836 236q22-74 0-150h50q-22 76 0 150Z\"/><rect x=\"896\" y=\"160\" width=\"30\" height=\"76\"/><path d=\"M936 236V100q0-44 27-62 27 18 27 62v136Z\"/><rect x=\"961.5\" y=\"8\" width=\"3\" height=\"32\" rx=\"1.5\"/><rect x=\"998\" y=\"140\" width=\"24\" height=\"96\"/><path d=\"M1028 236V104l14-12 14 12v132Z\"/><path d=\"M1066 236V76l14-14 14 14v160Z\"/><path d=\"M1100 236V76l14-14 14 14v160Z\"/><rect x=\"1136\" y=\"120\" width=\"30\" height=\"116\"/><rect x=\"1172\" y=\"154\" width=\"36\" height=\"82\"/><path d=\"M1214 236V112l12-18 12 18v124Z\"/><rect x=\"1246\" y=\"142\" width=\"28\" height=\"94\"/><rect x=\"1280\" y=\"172\" width=\"44\" height=\"64\"/><rect x=\"1330\" y=\"132\" width=\"24\" height=\"104\"/><rect x=\"1360\" y=\"184\" width=\"60\" height=\"52\"/></g><g fill=\"none\" stroke=\"var(--sand-deep)\" stroke-width=\"1.6\" stroke-linecap=\"round\"><path d=\"M72 196v-10a4 4 0 0 1 8 0v10\" /><path d=\"M88 196v-10a4 4 0 0 1 8 0v10\" /><path d=\"M104 196v-10a4 4 0 0 1 8 0v10\" /><path d=\"M120 196v-10a4 4 0 0 1 8 0v10\" /><path d=\"M136 196v-10a4 4 0 0 1 8 0v10\" /><path d=\"M152 196v-10a4 4 0 0 1 8 0v10\" /><path d=\"M168 196v-10a4 4 0 0 1 8 0v10\" /><path d=\"M184 196v-10a4 4 0 0 1 8 0v10\" /><path d=\"M70 172h6\" /><path d=\"M85 172h6\" /><path d=\"M100 172h6\" /><path d=\"M115 172h6\" /><path d=\"M130 172h6\" /><path d=\"M145 172h6\" /><path d=\"M160 172h6\" /><path d=\"M175 172h6\" /><path d=\"M190 172h6\" /><path d=\"M241 86q10-9 20 0\" /><path d=\"M190 162h18M198 150h8\" /><path d=\"M309 120h14\" /><path d=\"M309 132h14\" /><path d=\"M309 144h14\" /><path d=\"M309 156h14\" /><path d=\"M309 168h14\" /><path d=\"M309 180h14\" /><path d=\"M309 192h14\" /><path d=\"M414 220v-12a4 4 0 0 1 8 0v12\" /><path d=\"M430 220v-12a4 4 0 0 1 8 0v12\" /><path d=\"M446 220v-12a4 4 0 0 1 8 0v12\" /><path d=\"M462 220v-12a4 4 0 0 1 8 0v12\" /><path d=\"M694 182h18\" /><path d=\"M694 193h18\" /><path d=\"M694 204h18\" /><path d=\"M694 215h18\" /><path d=\"M694 226h18\" /><path d=\"M726 160h22\" /><path d=\"M726 171h22\" /><path d=\"M726 182h22\" /><path d=\"M726 193h22\" /><path d=\"M726 204h22\" /><path d=\"M726 215h22\" /><path d=\"M726 226h22\" /><path d=\"M762 192h26\" /><path d=\"M762 203h26\" /><path d=\"M762 214h26\" /><path d=\"M762 225h26\" /><path d=\"M802 138h20\" /><path d=\"M802 149h20\" /><path d=\"M802 160h20\" /><path d=\"M802 171h20\" /><path d=\"M802 182h20\" /><path d=\"M802 193h20\" /><path d=\"M802 204h20\" /><path d=\"M802 215h20\" /><path d=\"M802 226h20\" /><path d=\"M839.6 97h42.8\" /><path d=\"M840.25 108h41.5\" /><path d=\"M840.9 119h40.2\" /><path d=\"M841.55 130h38.9\" /><path d=\"M846.2 141h29.6\" /><path d=\"M846.85 152h28.3\" /><path d=\"M847.5 163h27.0\" /><path d=\"M846.85 174h28.3\" /><path d=\"M846.2 185h29.6\" /><path d=\"M841.55 196h38.9\" /><path d=\"M840.9 207h40.2\" /><path d=\"M840.25 218h41.5\" /><path d=\"M839.6 229h42.8\" /><path d=\"M900 168h22\" /><path d=\"M900 178h22\" /><path d=\"M900 188h22\" /><path d=\"M900 198h22\" /><path d=\"M900 208h22\" /><path d=\"M900 218h22\" /><path d=\"M900 228h22\" /><path d=\"M940 88l23-16 23 16\" /><path d=\"M940 106l23-16 23 16\" /><path d=\"M940 124l23-16 23 16\" /><path d=\"M940 142l23-16 23 16\" /><path d=\"M940 160l23-16 23 16\" /><path d=\"M940 178l23-16 23 16\" /><path d=\"M940 196l23-16 23 16\" /><path d=\"M940 214l23-16 23 16\" /><path d=\"M940 232l23-16 23 16\" /><path d=\"M1032 112h20\" /><path d=\"M1032 122h20\" /><path d=\"M1032 132h20\" /><path d=\"M1032 142h20\" /><path d=\"M1032 152h20\" /><path d=\"M1032 162h20\" /><path d=\"M1032 172h20\" /><path d=\"M1032 182h20\" /><path d=\"M1032 192h20\" /><path d=\"M1032 202h20\" /><path d=\"M1032 212h20\" /><path d=\"M1032 222h20\" /><path d=\"M1070 86h20\" /><path d=\"M1070 95h20\" /><path d=\"M1070 104h20\" /><path d=\"M1070 113h20\" /><path d=\"M1070 122h20\" /><path d=\"M1070 131h20\" /><path d=\"M1070 140h20\" /><path d=\"M1070 149h20\" /><path d=\"M1070 158h20\" /><path d=\"M1070 167h20\" /><path d=\"M1070 176h20\" /><path d=\"M1070 185h20\" /><path d=\"M1070 194h20\" /><path d=\"M1070 203h20\" /><path d=\"M1070 212h20\" /><path d=\"M1070 221h20\" /><path d=\"M1104 86h20\" /><path d=\"M1104 95h20\" /><path d=\"M1104 104h20\" /><path d=\"M1104 113h20\" /><path d=\"M1104 122h20\" /><path d=\"M1104 131h20\" /><path d=\"M1104 140h20\" /><path d=\"M1104 149h20\" /><path d=\"M1104 158h20\" /><path d=\"M1104 167h20\" /><path d=\"M1104 176h20\" /><path d=\"M1104 185h20\" /><path d=\"M1104 194h20\" /><path d=\"M1104 203h20\" /><path d=\"M1104 212h20\" /><path d=\"M1104 221h20\" /><path d=\"M1140 129h22\" /><path d=\"M1140 139h22\" /><path d=\"M1140 149h22\" /><path d=\"M1140 159h22\" /><path d=\"M1140 169h22\" /><path d=\"M1140 179h22\" /><path d=\"M1140 189h22\" /><path d=\"M1140 199h22\" /><path d=\"M1140 209h22\" /><path d=\"M1140 219h22\" /><path d=\"M1140 229h22\" /><path d=\"M1176 163h28\" /><path d=\"M1176 173h28\" /><path d=\"M1176 183h28\" /><path d=\"M1176 193h28\" /><path d=\"M1176 203h28\" /><path d=\"M1176 213h28\" /><path d=\"M1176 223h28\" /><path d=\"M1250 151h20\" /><path d=\"M1250 161h20\" /><path d=\"M1250 171h20\" /><path d=\"M1250 181h20\" /><path d=\"M1250 191h20\" /><path d=\"M1250 201h20\" /><path d=\"M1250 211h20\" /><path d=\"M1250 221h20\" /><path d=\"M1334 141h16\" /><path d=\"M1334 151h16\" /><path d=\"M1334 161h16\" /><path d=\"M1334 171h16\" /><path d=\"M1334 181h16\" /><path d=\"M1334 191h16\" /><path d=\"M1334 201h16\" /><path d=\"M1334 211h16\" /><path d=\"M1334 221h16\" /></g><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".6\"><path d=\"M0 212h540M650 212h790M80 220h300M700 220h400M1180 220h220\" /></g></svg>",
   "TRIP_LINES": {
@@ -1348,8 +1360,8 @@
           "Couples and families"
         ],
         [
-          "Pace",
-          "Slow and walkable"
+          "Getting around",
+          "Walkable city, with day trips by car"
         ],
         [
           "Last checked",
@@ -1358,13 +1370,61 @@
       ],
       "sections": [
         [
-          "Where to eat",
-          "Places we ate on our trip. Check halal status with each place before you go, and ask about cross-contamination if some also serve alcohol.",
+          "Where to stay",
+          "",
           [
             [
-              "ETA Burger",
-              "smash burgers"
+              "Sarajevo Old Town (Baščaršija)",
+              "the best area for atmosphere, food and walking around"
             ],
+            [
+              "Ilidža",
+              "quieter, with resorts and spas"
+            ],
+            [
+              "Mostar Old Town",
+              "best for bridge views and cafes"
+            ]
+          ]
+        ],
+        [
+          "Hotels we'd look at",
+          "A starting point, not a halal list. We check food, pools and alcohol with the hotel for you before we book.",
+          [
+            [
+              "Swissôtel Sarajevo",
+              "Sarajevo"
+            ],
+            [
+              "Malak Regency Hotel",
+              "Ilidža"
+            ],
+            [
+              "Hotel Hills Sarajevo",
+              "Ilidža"
+            ],
+            [
+              "Courtyard by Marriott Sarajevo",
+              "Sarajevo"
+            ],
+            [
+              "Residence 33",
+              "Sarajevo"
+            ],
+            [
+              "Hotel Mepas",
+              "Mostar"
+            ],
+            [
+              "Eden Hotel",
+              "Mostar"
+            ]
+          ]
+        ],
+        [
+          "Where to eat in Sarajevo",
+          "Places we ate on our trip. Check halal status with each place before you go, and ask about cross-contamination where alcohol is served too.",
+          [
             [
               "Klopa",
               "modern, casual dishes"
@@ -1374,20 +1434,44 @@
               "for ćevapi"
             ],
             [
+              "Rota",
+              "for ćevapi too"
+            ],
+            [
               "Buregdžinica Bosna",
               "for burek"
+            ],
+            [
+              "Mah Sah Mat Burger",
+              ""
+            ],
+            [
+              "ETA Burger",
+              "smash burgers"
             ],
             [
               "burgrs",
               "smash burgers too"
             ],
             [
-              "Pekara Imaret",
-              "pizzas and sweet pastries"
+              "Enza Burger",
+              ""
             ],
             [
               "Brunch SA",
               "brunch and good coffee"
+            ],
+            [
+              "Pekara Imaret",
+              "pizzas and sweet pastries"
+            ],
+            [
+              "Kilim, Ilidža",
+              ""
+            ],
+            [
+              "MADO",
+              "Turkish"
             ]
           ]
         ],
@@ -1404,6 +1488,10 @@
               "views over the city"
             ],
             [
+              "Fabrika",
+              "coffee"
+            ],
+            [
               "Baklava Dućan",
               "traditional Bosnian desserts"
             ],
@@ -1412,70 +1500,221 @@
               "pastries and local sweets"
             ],
             [
-              "La Soul Cafe",
-              "coffee, with burgers too"
+              "Badem",
+              "desserts"
+            ],
+            [
+              "Hacı Niyazi",
+              ""
+            ],
+            [
+              "Fıstıkzade",
+              ""
+            ],
+            [
+              "Mrvica",
+              ""
+            ],
+            [
+              "Lokmas",
+              ""
             ],
             [
               "Sweets&Co",
               "pretty desserts"
+            ],
+            [
+              "La Soul Cafe",
+              "coffee, with burgers too"
             ]
           ]
         ],
         [
-          "Places to visit",
+          "Where to eat in Mostar",
+          "",
+          [
+            [
+              "Divan Restaurant",
+              ""
+            ],
+            [
+              "Šadrvan",
+              ""
+            ],
+            [
+              "Tima Irma",
+              ""
+            ],
+            [
+              "Hindin Han",
+              ""
+            ],
+            [
+              "Urban Grill",
+              ""
+            ]
+          ]
+        ],
+        [
+          "Things to do in Sarajevo",
           "",
           [
             [
               "Baščaršija",
-              "the Ottoman old town"
+              "the Ottoman old town and its bazaar streets"
+            ],
+            [
+              "Gazi Husrev-beg Mosque",
+              "and Jumu'ah there if you can"
+            ],
+            [
+              "Ferhadija",
+              "a stroll along the old street"
             ],
             [
               "Yellow Fortress",
               "a sunset view over the city"
             ],
             [
-              "Latin Bridge",
-              "where Franz Ferdinand was assassinated in 1914"
+              "Trebević cable car",
+              "views over Sarajevo and the old Olympic bobsled track"
+            ],
+            [
+              "Museum of Crimes Against Humanity and Genocide",
+              ""
             ],
             [
               "Tunnel of Hope Museum",
               "the city's wartime history"
             ],
             [
-              "Trebević cable car",
-              "views over Sarajevo"
-            ]
-          ]
-        ],
-        [
-          "Things to do",
-          "",
-          [
-            [
-              "Lukomir",
-              "a day trip to the mountain village"
+              "Latin Bridge",
+              "where Franz Ferdinand was assassinated in 1914"
             ],
             [
               "Vrelo Bosne",
               "a walk through the park"
             ],
             [
-              "Jumu'ah",
-              "at Gazi Husrev-beg Mosque"
+              "The hills outside the city",
+              "for the views"
+            ]
+          ]
+        ],
+        [
+          "Mostar and nearby",
+          "",
+          [
+            [
+              "Stari Most",
+              "the Old Bridge, and the bridge divers"
             ],
             [
-              "Neretva",
-              "rafting near Konjic"
+              "Koski Mehmed Pasha Mosque",
+              "climb the minaret for the view"
             ],
             [
-              "Ferhadija",
-              "a stroll along the old street"
+              "A boat ride on the Neretva",
+              ""
+            ],
+            [
+              "Blagaj Tekke",
+              "the dervish house at the river spring"
+            ],
+            [
+              "Počitelj",
+              "the fortress village"
+            ],
+            [
+              "Kravica Waterfalls",
+              ""
+            ]
+          ]
+        ],
+        [
+          "Adventure day trips",
+          "Highly recommended. Nature is a big part of Bosnia, not just the cities.",
+          [
+            [
+              "Lukomir",
+              "the highest village in Bosnia, with mountain views"
+            ],
+            [
+              "Bjelašnica",
+              "quad biking in the mountains"
+            ],
+            [
+              "Umoljani",
+              "village and canyon views"
+            ],
+            [
+              "Konjic",
+              "rafting on the Neretva"
+            ],
+            [
+              "Visoko",
+              "the Bosnian pyramids"
+            ],
+            [
+              "Travnik",
+              "the fortress and the Coloured Mosque"
+            ],
+            [
+              "Jajce",
+              "the waterfall and the Pliva lakes"
+            ]
+          ]
+        ],
+        [
+          "Suggested route",
+          "Sarajevo, Konjic, Jablanica, Mostar, Blagaj, Počitelj and the Kravica Waterfalls, then on to Herceg Novi and Kotor in Montenegro.",
+          []
+        ],
+        [
+          "Must-try food",
+          "",
+          [
+            [
+              "Ćevapi",
+              "grilled meat kebabs, definitely try"
+            ],
+            [
+              "Burek",
+              "filled pastry pie"
+            ],
+            [
+              "Bosnian coffee",
+              "traditional and strong"
+            ],
+            [
+              "Baklava",
+              "nut and syrup pastry"
+            ],
+            [
+              "Klepe",
+              "meat-filled dumplings"
+            ],
+            [
+              "Tufahija",
+              "walnut-stuffed apple"
+            ],
+            [
+              "Krempita",
+              "vanilla custard cake"
+            ],
+            [
+              "Trileće",
+              "milk-soaked sponge cake"
+            ],
+            [
+              "Hurmašice",
+              "syrup-soaked biscuits"
             ]
           ]
         ],
         [
           "Where to pray",
-          "",
+          "Mosques are everywhere and easy to get to. A few worth visiting:",
           [
             [
               "Gazi Husrev-beg Mosque",
@@ -1496,6 +1735,24 @@
             [
               "Ilidža Central Mosque",
               "very modern"
+            ]
+          ]
+        ],
+        [
+          "Good to know",
+          "",
+          [
+            [
+              "Halal food",
+              "one of the most halal-friendly countries in Europe, and many traditional restaurants serve halal meat as standard"
+            ],
+            [
+              "Feel",
+              "Sarajevo feels safe and very Muslim-friendly"
+            ],
+            [
+              "Getting around",
+              "a car or private driver makes the day trips easy"
             ]
           ]
         ]
@@ -1529,7 +1786,7 @@
         ],
         [
           "Getting around",
-          "Small and easy, with ferries to Gozo"
+          "Small and easy, best with a hire car, and ferries to Gozo and Comino"
         ],
         [
           "Last checked",
@@ -1538,16 +1795,84 @@
       ],
       "sections": [
         [
+          "Where to stay",
+          "If you're searching for a halal hotel in Malta, read the details carefully. Most hotels serve alcohol, and \"halal-friendly\" usually means a halal option on request rather than a halal kitchen, so we ask the hotel directly and tell you what they confirm. Where you stay matters more:",
+          [
+            [
+              "St Julian's and Sliema",
+              "best for restaurants, cafes and evening walks, close to several halal menus and the ferry to Valletta"
+            ],
+            [
+              "Mellieħa",
+              "quieter, near the sandy beaches and the Gozo ferry"
+            ],
+            [
+              "Valletta",
+              "the capital, for sightseeing and history, quieter at night"
+            ]
+          ]
+        ],
+        [
+          "Hotels we'd look at",
+          "A starting point, not a halal list. We check food, pools and alcohol with the hotel for you before we book.",
+          [
+            [
+              "Hilton Malta",
+              "St Julian's"
+            ],
+            [
+              "InterContinental Malta",
+              "St Julian's"
+            ],
+            [
+              "Hyatt Regency Malta",
+              "St Julian's"
+            ],
+            [
+              "Solana Hotel & Spa",
+              "Mellieħa"
+            ],
+            [
+              "Radisson Blu Resort & Spa, Golden Sands",
+              "Golden Bay"
+            ],
+            [
+              "db Seabank Resort + Spa",
+              "Mellieħa Bay"
+            ]
+          ]
+        ],
+        [
           "Where to eat",
-          "Places listed as halal, or with a halal menu. Check with each place before you go, and ask about cross-contamination where alcohol is served too.",
+          "Places listed as halal, or with a halal menu. Check halal status with each place before you go, and ask about cross-contamination where alcohol is served too.",
           [
             [
               "Shakinah, Msida",
-              "listed as halal"
+              "Indian, listed as halal"
             ],
             [
               "Hugo's Burger Bar, St Julian's",
               "ask which items are halal"
+            ],
+            [
+              "Falafel Street",
+              ""
+            ],
+            [
+              "Sultan Kebab & Pizza",
+              ""
+            ],
+            [
+              "Mamounia",
+              ""
+            ],
+            [
+              "House of Spice",
+              ""
+            ],
+            [
+              "Claudio's Pizza",
+              ""
             ],
             [
               "Hassan Fatayer & Falafel, Sliema",
@@ -1572,12 +1897,12 @@
           "",
           [
             [
-              "Lot 61 Coffee Roasters, Valletta",
-              ""
-            ],
-            [
               "Fontanella Tea Garden, Mdina",
               "a must-visit, with views across the island"
+            ],
+            [
+              "Lot 61 Coffee Roasters, Valletta",
+              ""
             ],
             [
               "Debbie's Cafe, Mellieħa",
@@ -1590,65 +1915,107 @@
             [
               "Terryberry Tearoom, St Paul's Bay",
               ""
+            ],
+            [
+              "Oakberry",
+              "açaí bowls"
+            ],
+            [
+              "Cinnabon",
+              ""
             ]
           ]
         ],
         [
-          "Places to visit",
+          "Things to do",
           "",
           [
             [
-              "Comino",
-              "by boat, for clear water"
+              "Valletta and Upper Barrakka Gardens",
+              "views over the Grand Harbour"
             ],
             [
-              "Upper Barrakka Gardens",
-              "views over the Grand Harbour"
+              "Mdina",
+              "the old walled city, then Fontanella for cake"
+            ],
+            [
+              "Blue Grotto",
+              "a boat trip into the sea caves"
+            ],
+            [
+              "Ħaġar Qim",
+              "prehistoric temples on the south coast"
+            ],
+            [
+              "Golden Bay",
+              "for sunset"
+            ],
+            [
+              "Popeye Village viewpoint",
+              ""
+            ],
+            [
+              "Coral Lagoon",
+              "near Mellieħa"
             ],
             [
               "Għajn Tuffieħa Bay",
               "for the views"
             ],
             [
-              "Mdina",
-              "the old walled city"
+              "Spinola Bay",
+              "an evening walk in St Julian's"
             ],
             [
-              "Blue Grotto",
-              "sea caves on the south coast"
-            ],
-            [
-              "Gozo",
-              "the salt pans and the Citadel"
+              "Malta Chocolate Factory",
+              ""
             ]
           ]
         ],
         [
-          "Where to stay",
-          "If you're searching for a halal hotel in Malta, read the details carefully. Most hotels serve alcohol, and \"halal-friendly\" usually means a halal option on request rather than a halal kitchen, so we ask the hotel directly and tell you what they confirm. Where you stay matters more:",
+          "Gozo and Comino",
+          "Both are worth a day each.",
           [
             [
-              "Sliema",
-              "on the seafront, close to several halal menus and the ferry to Valletta"
+              "Gozo day trip",
+              "the Citadel, the salt pans and Wied il-Għasri"
             ],
             [
-              "St Julian's",
-              "livelier, with more restaurants within walking distance"
+              "Tal Mixta Cave",
+              "a view over Ramla Bay"
             ],
             [
-              "Valletta",
-              "the capital, for history and the Grand Harbour, quieter at night"
-            ],
-            [
-              "Mellieħa",
-              "in the north, near the sandy beaches and the Gozo ferry"
+              "Blue Lagoon, Comino",
+              "by boat or on a cruise, for clear water"
             ]
           ]
         ],
         [
           "Where to pray",
-          "Mariam Al-Batool Mosque in Paola, around 15 to 20 minutes from Valletta, has a prayer hall, wudu area and Islamic centre. Jumu'ah is held there; arrive early for a space inside. A prayer app helps with times and qibla, and a travel prayer mat is worth packing.",
+          "Mariam Al-Batool Mosque in Paola, around 15 to 20 minutes from Valletta and St Julian's, has a prayer hall, wudu area and Islamic centre. Jumu'ah is held there; arrive early for a space inside. A prayer app helps with times and qibla, and a travel prayer mat is worth packing.",
           []
+        ],
+        [
+          "Quick tips",
+          "",
+          [
+            [
+              "Hire a car",
+              "it makes everything much easier"
+            ],
+            [
+              "Halal food",
+              "easiest to find around St Julian's and Sliema"
+            ],
+            [
+              "Gozo and Comino",
+              "definitely worth doing"
+            ],
+            [
+              "Comfortable shoes",
+              "for the viewpoints and old towns"
+            ]
+          ]
         ]
       ]
     },
@@ -1659,8 +2026,16 @@
           "About 8 hours direct from Manchester"
         ],
         [
+          "Entry",
+          "UK passport holders need an approved ESTA before flying"
+        ],
+        [
           "Halal food",
           "Plenty, across all five boroughs"
+        ],
+        [
+          "Mosque",
+          "Islamic Cultural Center of New York, Manhattan"
         ],
         [
           "Getting around",
@@ -1675,10 +2050,6 @@
           "Spring and autumn"
         ],
         [
-          "Dress",
-          "Anything goes"
-        ],
-        [
           "Budget",
           "Plan for city prices"
         ],
@@ -1688,6 +2059,54 @@
         ]
       ],
       "sections": [
+        [
+          "Where to stay",
+          "",
+          [
+            [
+              "Midtown Manhattan",
+              "central, close to Times Square, Fifth Avenue and Central Park"
+            ],
+            [
+              "Lower Manhattan",
+              "quieter at night, near the 9/11 Memorial and the Brooklyn Bridge"
+            ],
+            [
+              "Brooklyn",
+              "skyline views, a local feel and several of the halal places below"
+            ]
+          ]
+        ],
+        [
+          "Hotels we'd look at",
+          "A starting point, not a halal list. We check food, pools and alcohol with the hotel for you before we book.",
+          [
+            [
+              "The Langham, New York, Fifth Avenue",
+              "Midtown"
+            ],
+            [
+              "Park Hyatt New York",
+              "Midtown"
+            ],
+            [
+              "Arlo Midtown",
+              "Midtown"
+            ],
+            [
+              "citizenM New York Times Square",
+              "Midtown"
+            ],
+            [
+              "Hyatt Centric Times Square",
+              "Midtown"
+            ],
+            [
+              "The William Vale",
+              "Brooklyn"
+            ]
+          ]
+        ],
         [
           "Brunch and cafes",
           "Places we ate at that are listed as halal. Opening times, menus and halal status change, so check before you go.",
@@ -1731,6 +2150,440 @@
               "combo over rice and smash burgers"
             ]
           ]
+        ],
+        [
+          "Things to do",
+          "",
+          [
+            [
+              "Central Park",
+              "walk or hire bikes"
+            ],
+            [
+              "Brooklyn Bridge",
+              "walk across at sunset, then DUMBO for the skyline"
+            ],
+            [
+              "Top of the Rock or Edge",
+              "views over the city"
+            ],
+            [
+              "The Met",
+              "including its Islamic art galleries"
+            ],
+            [
+              "Staten Island Ferry",
+              "free, with views of the Statue of Liberty"
+            ],
+            [
+              "9/11 Memorial",
+              ""
+            ],
+            [
+              "The High Line and Chelsea Market",
+              ""
+            ],
+            [
+              "Grand Central Terminal",
+              ""
+            ],
+            [
+              "Times Square",
+              "best seen at night"
+            ]
+          ]
+        ],
+        [
+          "Where to pray",
+          "The Islamic Cultural Center of New York, on Third Avenue at 96th Street, is the city's best-known mosque. There are many more across the boroughs, so a prayer app helps with times, qibla and the nearest masjid.",
+          []
+        ],
+        [
+          "Good to know",
+          "",
+          [
+            [
+              "ESTA",
+              "apply online before you fly, it isn't automatic"
+            ],
+            [
+              "Halal carts",
+              "on street corners all over Manhattan"
+            ],
+            [
+              "Tipping",
+              "around 18 to 20% is expected in restaurants"
+            ],
+            [
+              "Walking",
+              "you'll do a lot of it, so bring comfortable shoes"
+            ]
+          ]
+        ]
+      ]
+    },
+    "phuket": {
+      "facts": [
+        [
+          "Halal food",
+          "Easy to find, especially in Patong, Phuket Town, Kamala and Rawai"
+        ],
+        [
+          "Mosques",
+          "Across the island, including Patong Mosque"
+        ],
+        [
+          "Alcohol",
+          "Common in tourist areas and resorts"
+        ],
+        [
+          "Dress",
+          "Relaxed; cover up at mosques and temples"
+        ],
+        [
+          "When to go",
+          "November to April"
+        ],
+        [
+          "Suits",
+          "Couples, honeymoons and families"
+        ],
+        [
+          "Getting around",
+          "Private drivers are affordable and convenient"
+        ],
+        [
+          "Last checked",
+          "28 November 2026"
+        ]
+      ],
+      "sections": [
+        [
+          "Where to stay",
+          "",
+          [
+            [
+              "Patong Beach",
+              "busy, best for tours and halal food"
+            ],
+            [
+              "Kamala Beach",
+              "quieter, with resorts for couples and families"
+            ],
+            [
+              "Phuket Old Town",
+              "cafes, culture and boutique hotels"
+            ],
+            [
+              "Bang Tao and Laguna",
+              "the upscale resort area"
+            ]
+          ]
+        ],
+        [
+          "Hotels we'd look at",
+          "A starting point, not a halal list. We check food, pools and alcohol with the hotel for you before we book.",
+          [
+            [
+              "Keemala",
+              "Kamala"
+            ],
+            [
+              "The Naka Phuket",
+              "Kamala"
+            ],
+            [
+              "Angsana Laguna Phuket",
+              "Bang Tao"
+            ],
+            [
+              "The Slate",
+              "Nai Yang"
+            ],
+            [
+              "Amari Phuket",
+              "Patong"
+            ],
+            [
+              "Avista Hideaway Phuket Patong",
+              "Patong"
+            ],
+            [
+              "Four Points by Sheraton Phuket Patong Beach",
+              "Patong"
+            ],
+            [
+              "Holiday Inn Resort Phuket",
+              "Patong"
+            ],
+            [
+              "Avista Grande Phuket Karon",
+              "Karon"
+            ],
+            [
+              "Courtyard by Marriott Phuket Town",
+              "Phuket Town"
+            ]
+          ]
+        ],
+        [
+          "Local Thai halal food",
+          "Phuket has a large Muslim community, so halal Thai food is easy to find. Check halal status with each place before you go, and ask about cross-contamination where alcohol is served too.",
+          [
+            [
+              "Southern Thai curry and rice shops",
+              "cheap and authentic, dishes from around 50 baht"
+            ],
+            [
+              "Naka Night Market",
+              "halal stalls with lots of variety"
+            ],
+            [
+              "Anwa Lookchin Pla",
+              "fishball noodle soup"
+            ],
+            [
+              "Kusuma Halal Thai Seafood",
+              ""
+            ],
+            [
+              "Ghadafi Halal Food Restaurant",
+              ""
+            ],
+            [
+              "Hawa Kitchen Thai Halal Food",
+              ""
+            ],
+            [
+              "Rayaan Oriental",
+              ""
+            ],
+            [
+              "Om Tala Halal Restaurant",
+              "near Patong Mosque"
+            ]
+          ]
+        ],
+        [
+          "Popular halal spots",
+          "",
+          [
+            [
+              "Blu Saffron, Patong",
+              "Middle Eastern and Thai fusion"
+            ],
+            [
+              "Pantai Seaview Restaurant",
+              "halal seafood with sunset views"
+            ],
+            [
+              "Al Tarboosh",
+              "shawarma and grills"
+            ],
+            [
+              "Sultan's Grill, Patong",
+              ""
+            ],
+            [
+              "Cappadocia Turkish Restaurant, Kamala",
+              ""
+            ],
+            [
+              "Ko Ang Seafood, Rawai",
+              "in the Muslim village"
+            ]
+          ]
+        ],
+        [
+          "Middle Eastern, Indian and international",
+          "",
+          [
+            [
+              "Casablanca",
+              "Middle Eastern"
+            ],
+            [
+              "Al Basha",
+              "Lebanese"
+            ],
+            [
+              "Cairo Restaurant",
+              ""
+            ],
+            [
+              "Ali Baba",
+              ""
+            ],
+            [
+              "Dubai Sheeshah Restaurant",
+              ""
+            ],
+            [
+              "Royal Indian Restaurant",
+              ""
+            ],
+            [
+              "Kohinoor",
+              "Indian"
+            ],
+            [
+              "Amritsr",
+              "Indian"
+            ],
+            [
+              "Royal Kitchen",
+              "Indian, Arabic and Thai"
+            ]
+          ]
+        ],
+        [
+          "Cafes and casual",
+          "Ask about halal status here in particular.",
+          [
+            [
+              "Three Monkeys",
+              "dinner in the jungle"
+            ],
+            [
+              "Thyme",
+              "fine dining"
+            ],
+            [
+              "Prime Burger",
+              ""
+            ],
+            [
+              "Mad Cow Burger",
+              ""
+            ],
+            [
+              "Mashaa",
+              "brunch"
+            ],
+            [
+              "Green Gourmet",
+              "European-style"
+            ]
+          ]
+        ],
+        [
+          "Island trips and adventure",
+          "Island tours depend on the weather, so keep a spare day.",
+          [
+            [
+              "Phi Phi Islands",
+              "by speedboat or semi-private yacht"
+            ],
+            [
+              "Phang Nga Bay",
+              "kayaking through caves and lagoons at sunrise"
+            ],
+            [
+              "James Bond Island",
+              ""
+            ],
+            [
+              "Snorkelling",
+              "around the Coral Islands"
+            ],
+            [
+              "Elephant bathing",
+              "at an ethical sanctuary only, no riding"
+            ]
+          ]
+        ],
+        [
+          "Viewpoints and culture",
+          "",
+          [
+            [
+              "Samet Nangshe Viewpoint",
+              "for sunrise, then lunch at Sametnangshe Boutique"
+            ],
+            [
+              "Phuket Old Town",
+              "colourful streets and cafes"
+            ],
+            [
+              "Patong Mosque",
+              ""
+            ],
+            [
+              "Sunset walks",
+              "on Kamala or Kata beach"
+            ]
+          ]
+        ],
+        [
+          "Night markets",
+          "",
+          [
+            [
+              "Naka Night Market",
+              "the best for halal street food and shopping"
+            ],
+            [
+              "Chillva Market",
+              "trendy, in Phuket Town"
+            ],
+            [
+              "Malin Plaza, Patong",
+              "smaller, for food"
+            ]
+          ]
+        ],
+        [
+          "Must-try food",
+          "",
+          [
+            [
+              "Khao mok",
+              "Thai-Muslim biryani-style rice"
+            ],
+            [
+              "Southern Thai curry and rice",
+              ""
+            ],
+            [
+              "Massaman curry",
+              ""
+            ],
+            [
+              "Pad Thai",
+              ""
+            ],
+            [
+              "Tom yum soup",
+              ""
+            ],
+            [
+              "Grilled seafood",
+              "from Muslim-owned places"
+            ],
+            [
+              "Mango sticky rice",
+              ""
+            ]
+          ]
+        ],
+        [
+          "Relaxed days",
+          "",
+          [
+            [
+              "Thai cooking class",
+              "pad Thai, tom yum and mango sticky rice"
+            ],
+            [
+              "A spa and massage day",
+              ""
+            ]
+          ]
+        ],
+        [
+          "Where to pray",
+          "Patong Mosque is close to the beach and surrounded by halal restaurants. There are mosques across the island, especially around Phuket Town, Kamala and Rawai, and a prayer app helps with times and qibla.",
+          []
         ]
       ]
     }

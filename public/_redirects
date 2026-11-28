@@ -19,6 +19,7 @@ https://www.sapharatravel.co.uk/* https://sapharatravel.co.uk/:splat 301
 /langkawi /destinations/langkawi 301
 /sarajevo /guides/sarajevo 301
 /malta /guides/malta 301
+/phuket /guides/phuket 301
 
 # Other likely old or guessed addresses
 /terms /booking-terms 301
