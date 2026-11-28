@@ -1531,6 +1531,70 @@
     480,
     800
    ]
+  },
+  "guides/editorial-malta-pastizzi.webp": {
+   "full": 1440,
+   "h": 800,
+   "w": [
+    480,
+    800
+   ]
+  },
+  "guides/editorial-malta-comino.webp": {
+   "full": 1440,
+   "h": 600,
+   "w": [
+    480,
+    800
+   ]
+  },
+  "guides/editorial-new-york-bagel.webp": {
+   "full": 1440,
+   "h": 686,
+   "w": [
+    480,
+    800
+   ]
+  },
+  "guides/editorial-new-york-central-park.webp": {
+   "full": 1440,
+   "h": 873,
+   "w": [
+    480,
+    800
+   ]
+  },
+  "guides/editorial-phuket-massaman.webp": {
+   "full": 1440,
+   "h": 800,
+   "w": [
+    480,
+    800
+   ]
+  },
+  "guides/editorial-phuket-old-town.webp": {
+   "full": 1440,
+   "h": 873,
+   "w": [
+    480,
+    800
+   ]
+  },
+  "guides/editorial-sarajevo-cevapi.webp": {
+   "full": 1440,
+   "h": 800,
+   "w": [
+    480,
+    800
+   ]
+  },
+  "guides/editorial-sarajevo-mostar.webp": {
+   "full": 1440,
+   "h": 873,
+   "w": [
+    480,
+    800
+   ]
   }
  }
 }
