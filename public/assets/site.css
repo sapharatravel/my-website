@@ -907,7 +907,7 @@ main { padding-bottom: 0; }
 .mm-trips > span { border-bottom: 0; }
 .mm-sub { display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--s-16); padding-bottom: var(--s-12); border-bottom: 1px solid var(--rule); }
 .mm-sub a { display: flex; align-items: center; min-height: 44px; font-size: 16px; text-decoration: none; color: var(--ink); }
-.mm-actions { display: flex; flex-wrap: wrap; gap: var(--s-12); align-items: center; margin-bottom: var(--s-12); }
+.mm-actions { display: flex; flex-wrap: wrap; gap: var(--s-12); align-items: center; margin-top: var(--s-12); }
 .mm-actions .textlink { min-height: 44px; display: inline-flex; align-items: center; }
 html.mm-open, html.mm-open body { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) { .mmenu { transition: none; transform: none; } }
