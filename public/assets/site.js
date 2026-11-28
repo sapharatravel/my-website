@@ -660,6 +660,15 @@
       event.preventDefault(); select(next, true);
     });
   });
-  window.addEventListener("resize", function () { positionPill(active, true); }, {passive:true});
-  positionPill(0, true);
+  function syncPill() { positionPill(active, true); }
+  // The homepage stylesheet can load after the first measurement on smaller screens.
+  if ("ResizeObserver" in window) {
+    var tabResize = new ResizeObserver(syncPill);
+    tabResize.observe(tabsWrap);
+    tabs.forEach(function (tab) { tabResize.observe(tab); });
+  } else {
+    window.addEventListener("load", syncPill, { once: true });
+    window.addEventListener("resize", syncPill, { passive: true });
+  }
+  syncPill();
 })();
