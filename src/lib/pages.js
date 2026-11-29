@@ -318,16 +318,17 @@ const GUIDE_PHOTOS = {
 function guideHotelCards(pg, hotels) {
   const cards = hotels.map(([name, area, official]) => {
     const [teaser, description, check] = GUIDE_HOTELS[name] ?? [];
-    const imageKey = GUIDE_HOTEL_PHOTOS.hotels[name];
+    const propertyPhoto = GUIDE_HOTEL_PHOTOS[name];
     let photo = "";
-    if (imageKey) {
-      const image = `guides/hotel-${imageKey}.webp`;
+    let photoCredit = "";
+    if (propertyPhoto) {
+      const { file, alt, author, source, license, licenseUrl } = propertyPhoto;
+      const image = `guides/hotel-${file}.webp`;
       const { full, h: height } = IMGS.photos[image];
-      const [place, alt] = GUIDE_HOTEL_PHOTOS.photos[imageKey];
       photo = `<span class="guide-hotel-media">
           <img src="${pg.img(image)}" alt="${esc(alt)}" width="${full}" height="${height}" loading="lazy" decoding="async">
-          <span class="guide-hotel-photo-label">Area photo · ${esc(place)}</span>
         </span>`;
+      photoCredit = `<p class="guide-hotel-credit">Photo by <a href="${esc(source)}">${esc(author)}</a> · <a href="${esc(licenseUrl)}">${esc(license)}</a> · Cropped and colour-graded</p>`;
     }
     const enquiry = WA_BASE + "?text=" + encodeURIComponent(`Salaams, could you help me plan a stay at ${name} in ${area}?`);
     const officialLink = official
@@ -347,6 +348,7 @@ function guideHotelCards(pg, hotels) {
         ${description ? `<p>${esc(description)}</p>` : ""}
         ${check ? `<div class="guide-hotel-check"><strong>What we can check</strong><p>${esc(check)}</p></div>` : ""}
         <div class="guide-hotel-actions">${split("Ask on WhatsApp", enquiry)}${officialLink}</div>
+        ${photoCredit}
       </div>
     </details>`;
   }).join("");
