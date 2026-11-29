@@ -754,7 +754,11 @@ main { padding-bottom: 0; }
 .guide-hotel-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-12); align-items: start; margin-top: var(--s-24); }
 @media (min-width: 640px) { .guide-hotel-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; } }
 .guide-hotel { min-width: 0; background: var(--paper); border: 1px solid var(--cream); border-radius: var(--r-card); box-shadow: var(--shadow-sm); }
-.guide-hotel > summary { display: flex; flex-direction: column; align-items: flex-start; min-height: 100%; padding: var(--s-24); cursor: pointer; list-style: none; border-radius: inherit; }
+.guide-hotel > summary { display: flex; flex-direction: column; min-height: 100%; cursor: pointer; list-style: none; border-radius: inherit; }
+.guide-hotel-media { display: block; position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: var(--r-card) var(--r-card) 0 0; background: var(--sand); }
+.guide-hotel-media img { display: block; width: 100%; height: 100%; object-fit: cover; filter: sepia(.12) saturate(.96); }
+.guide-hotel-photo-label { position: absolute; inset: auto auto var(--s-8) var(--s-8); max-inline-size: calc(100% - 2 * var(--s-8)); border-radius: var(--r-pill); padding: var(--s-4) var(--s-8); background: var(--paper); color: var(--ink); font-size: .75rem; line-height: 1.35; }
+.guide-hotel-card-copy { display: flex; flex: 1; flex-direction: column; align-items: flex-start; min-width: 0; padding: var(--s-24); }
 .guide-hotel > summary::-webkit-details-marker { display: none; }
 .guide-hotel[open] > summary { min-height: 0; }
 .guide-hotel-area { color: var(--grey); font-size: var(--fs-caption); font-weight: 500; }
