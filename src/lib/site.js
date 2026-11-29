@@ -245,6 +245,7 @@ const SIZES = [
   [/^st-(dest-|madinah-|langkawi-|dubai-alfahidi)/, "(min-width: 1920px) 560px, (min-width: 1024px) 34vw, (min-width: 768px) 50vw, 56vw"], // two per row on phones
   [/^st-/, "(min-width: 1920px) 560px, (min-width: 1024px) 34vw, (min-width: 768px) 50vw, 100vw"],
   [/^dest-/, "(min-width: 1440px) 340px, (min-width: 1024px) 24vw, 50vw"],
+  [/^guides\/hotel-/, "(min-width: 640px) 360px, 92vw"],
   [/^guides\/editorial-/, "(min-width: 768px) 720px, 92vw"],
   [/^guides\/guide-/, "(min-width: 1920px) 470px, (min-width: 1440px) 410px, (min-width: 768px) 33vw, 90vw"],
   [/^trip-/, "(min-width: 1440px) 420px, (min-width: 1024px) 31vw, (min-width: 768px) 48vw, 92vw"],

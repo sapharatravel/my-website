@@ -2,6 +2,7 @@
 import { assetV, C, Page, WA, WA_BASE, ARROW, waMark, IG, SITE, ORG_ID, cleanPath, esc, waGlyph, split, planLink, crumbs, beats, photoHero, shareBtn, pageHead, crumbBar, band, intro, why, rustPanel, chips, faq, cta, tripCard, countryFlag, destCard, placeCard, gcard, ico, igStrip, srcsetFor } from "./site.js";
 import GUIDE_WA from "../data/guide-whatsapp.json";
 import GUIDE_HOTELS from "../data/guide-hotels.json";
+import GUIDE_HOTEL_PHOTOS from "../data/guide-hotel-photos.json";
 import IMGS from "../data/img-sizes.json";
 
 import hero from "../components/home/00-hero.html?raw";
@@ -265,7 +266,7 @@ export function guidesIndex() {
 }
 
 // Keep the visible update date and the Article metadata in sync.
-const GUIDE_UPDATED = ["2026-11-28", "28 November 2026"];
+const GUIDE_UPDATED = ["2026-11-29", "29 November 2026"];
 const GUIDE_DETAILS = {
   sarajevo: {
     headline: "Muslim-friendly travel guide to Sarajevo and Mostar",
@@ -317,16 +318,30 @@ const GUIDE_PHOTOS = {
 function guideHotelCards(pg, hotels) {
   const cards = hotels.map(([name, area, official]) => {
     const [teaser, description, check] = GUIDE_HOTELS[name] ?? [];
+    const imageKey = GUIDE_HOTEL_PHOTOS.hotels[name];
+    let photo = "";
+    if (imageKey) {
+      const image = `guides/hotel-${imageKey}.webp`;
+      const { full, h: height } = IMGS.photos[image];
+      const [place, alt] = GUIDE_HOTEL_PHOTOS.photos[imageKey];
+      photo = `<span class="guide-hotel-media">
+          <img src="${pg.img(image)}" alt="${esc(alt)}" width="${full}" height="${height}" loading="lazy" decoding="async">
+          <span class="guide-hotel-photo-label">Area photo · ${esc(place)}</span>
+        </span>`;
+    }
     const enquiry = WA_BASE + "?text=" + encodeURIComponent(`Salaams, could you help me plan a stay at ${name} in ${area}?`);
     const officialLink = official
       ? `<a class="guide-reference" href="${esc(official)}" aria-label="Official site for ${esc(name)}">Official hotel site</a>`
       : `<a class="textlink" href="${planLink(pg)}">Plan this trip</a>`;
     return `<details class="guide-hotel">
       <summary>
-        <span class="guide-hotel-area">${esc(area)}</span>
-        <span class="guide-hotel-name">${esc(name)}</span>
-        ${teaser ? `<span class="guide-hotel-teaser">${esc(teaser)}</span>` : ""}
-        <span class="guide-hotel-more">View details <span class="guide-hotel-arrow">${ARROW}</span></span>
+        ${photo}
+        <span class="guide-hotel-card-copy">
+          <span class="guide-hotel-area">${esc(area)}</span>
+          <span class="guide-hotel-name">${esc(name)}</span>
+          ${teaser ? `<span class="guide-hotel-teaser">${esc(teaser)}</span>` : ""}
+          <span class="guide-hotel-more">View details <span class="guide-hotel-arrow">${ARROW}</span></span>
+        </span>
       </summary>
       <div class="guide-hotel-detail">
         ${description ? `<p>${esc(description)}</p>` : ""}
