@@ -1,58 +1,90 @@
 {
-  "photos": {
-    "sarajevo-bridge": ["Latin Bridge, Sarajevo", "Sarajevo’s Latin Bridge and the buildings along the Miljacka at twilight"],
-    "sarajevo-old-town": ["Sarajevo Old Town", "The wooden Sebilj fountain and mountain backdrop in Baščaršija"],
-    "mostar": ["Mostar", "Mostar’s stone Old Bridge over the Neretva"],
-    "spinola-bay": ["Spinola Bay, St Julian’s", "Buildings in St Julian’s around Spinola Bay, with the Mediterranean behind them"],
-    "mellieha-coast": ["Mellieħa coastline", "The rocky shoreline of the Marfa peninsula in Mellieħa"],
-    "golden-bay": ["Golden Bay", "Cliffs and clear water near Golden Bay at sunrise"],
-    "lower-manhattan": ["Lower Manhattan", "Lower Manhattan’s skyline across calm water at dawn"],
-    "midtown": ["Midtown Manhattan", "The Empire State Building among Midtown skyscrapers at sunset"],
-    "broadway": ["Broadway, Manhattan", "A Broadway street sign in Manhattan"],
-    "williamsburg": ["Williamsburg, Brooklyn", "The Williamsburg Bridge and Manhattan skyline before sunset"],
-    "kamala": ["Kamala Beach", "Aerial view of Kamala Beach on Phuket’s coast at sunset"],
-    "bang-tao": ["Bang Tao Beach", "People watching the sunset on Bang Tao Beach"],
-    "phuket-coast": ["Phuket coast", "Wooden longtail boats on a beach in Phuket province"],
-    "patong": ["Patong", "Patong’s townscape and coastline seen from above"],
-    "patong-beach": ["Patong Beach", "White sand and the Andaman Sea at Patong Beach"],
-    "karon": ["Karon Beach", "A coconut palm on the shore at Karon Beach"],
-    "phuket-town": ["Phuket Old Town", "A clock tower above a cream-and-ochre corner building in Phuket Old Town"],
-    "spinola-aerial": ["St Julian’s and Sliema", "An aerial view of Spinola Bay and the surrounding waterfront neighbourhoods"],
-    "balluta": ["Balluta Bay, St Julian’s", "The church of Our Lady of Mount Carmel above Balluta Bay"],
-    "mostar-city": ["Mostar Old Town", "The stone Old Bridge and the rooftops of Mostar beneath the mountains"],
-    "laem-sing": ["Laem Sing Beach, Phuket", "A sandy cove bordered by forest at Laem Sing Beach"],
-    "sarajevo-skyline": ["Sarajevo skyline", "A view across Sarajevo and the hills around the city"],
-    "central-park": ["Central Park, Manhattan", "Snow along Bow Bridge with city buildings in the distance"]
+  "Courtyard by Marriott Sarajevo": {
+    "file": "courtyard-sarajevo",
+    "alt": "The rooftop lounge at Courtyard by Marriott Sarajevo looking over the city at dusk",
+    "author": "Rattan Sedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Rattan_Sedia_-_Hotel_Marriott_Sarajevo_(37381335885).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
   },
-  "hotels": {
-    "Swissôtel Sarajevo": "sarajevo-bridge",
-    "Malak Regency Hotel": "sarajevo-old-town",
-    "Hotel Hills Sarajevo": "sarajevo-skyline",
-    "Courtyard by Marriott Sarajevo": "sarajevo-bridge",
-    "Residence 33": "sarajevo-old-town",
-    "Hotel Mepas": "mostar",
-    "Eden Hotel": "mostar-city",
-    "Hilton Malta": "spinola-bay",
-    "InterContinental Malta": "spinola-aerial",
-    "Hyatt Regency Malta": "balluta",
-    "Solana Hotel & Spa": "mellieha-coast",
-    "Radisson Blu Resort & Spa, Golden Sands": "golden-bay",
-    "db Seabank Resort + Spa": "mellieha-coast",
-    "Moxy NYC Downtown": "lower-manhattan",
-    "Arlo Midtown": "midtown",
-    "citizenM New York Times Square": "broadway",
-    "Hyatt Centric Times Square": "central-park",
-    "The Langham, New York, Fifth Avenue": "midtown",
-    "The William Vale": "williamsburg",
-    "Keemala": "kamala",
-    "The Naka Phuket": "laem-sing",
-    "Angsana Laguna Phuket": "bang-tao",
-    "The Slate": "phuket-coast",
-    "Amari Phuket": "patong-beach",
-    "Avista Hideaway Phuket Patong": "patong",
-    "Four Points by Sheraton Phuket Patong Beach": "patong-beach",
-    "Holiday Inn Resort Phuket": "patong",
-    "Avista Grande Phuket Karon": "karon",
-    "Courtyard by Marriott Phuket Town": "phuket-town"
+  "Hilton Malta": {
+    "file": "hilton-malta",
+    "alt": "Hilton Malta’s pale stone facade and pool in St Julian’s",
+    "author": "Maxiiie",
+    "source": "https://commons.wikimedia.org/wiki/File:Hilton_Malta.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Arlo Midtown": {
+    "file": "arlo-midtown",
+    "alt": "Street-level facade of Arlo Midtown in New York",
+    "author": "Jim.henderson",
+    "source": "https://commons.wikimedia.org/wiki/File:Arlo_Midtown_2024_jeh.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "citizenM New York Times Square": {
+    "file": "citizenm-times-square",
+    "alt": "Colourful seating and pendant lights in the lobby of citizenM New York Times Square",
+    "author": "Paora",
+    "source": "https://commons.wikimedia.org/wiki/File:CitizenM_New_York_Times_Square_PA02.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "The Langham, New York, Fifth Avenue": {
+    "file": "langham-new-york",
+    "alt": "The lower floors and entrance of The Langham hotel on Fifth Avenue",
+    "author": "Jim.henderson",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Langham,_New_York,_Fifth_Avenue_HDR_2022_jeh.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "The William Vale": {
+    "file": "william-vale",
+    "alt": "A guest room at The William Vale with a balcony and a view across Brooklyn",
+    "author": "TaurusEmerald",
+    "source": "https://commons.wikimedia.org/wiki/File:The_William_Vale_Hotel_Bedroom_Brooklyn,_NYC.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Keemala": {
+    "file": "keemala",
+    "alt": "Keemala’s villas nestled on a wooded hillside in Phuket at sunrise",
+    "author": "Keemalaphuket",
+    "source": "https://commons.wikimedia.org/wiki/File:Keemala_Resort_Overview_at_Sunrise.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Angsana Laguna Phuket": {
+    "file": "angsana-laguna",
+    "alt": "Villas at Angsana Laguna Phuket beside the lagoon at dusk",
+    "author": "Banyantree2014",
+    "source": "https://commons.wikimedia.org/wiki/File:Angsana_Laguna_Phuket.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "Radisson Blu Resort & Spa, Golden Sands": {
+    "file": "radisson-golden-sands",
+    "alt": "Radisson Blu Golden Sands above the beach in Golden Bay",
+    "author": "Frank Vincentz",
+    "source": "https://commons.wikimedia.org/wiki/File:Malta_-_Mellieha_-_Triq_in-Nahhalija_%2B_Golden_Bay_02_ies.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "db Seabank Resort + Spa": {
+    "file": "db-seabank",
+    "alt": "The terraced buildings of db Seabank Resort beside Mellieħa Bay",
+    "author": "Frank Vincentz",
+    "source": "https://commons.wikimedia.org/wiki/File:Malta_-_Mellieha_-_Triq_il-Marfa%2BMellieha_Bay_(Triq_l-Erwieh)_03_ies.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "Holiday Inn Resort Phuket": {
+    "file": "holiday-inn-phuket",
+    "alt": "An elephant fountain beside the Busakorn Wing at Holiday Inn Resort Phuket",
+    "author": "funktion1",
+    "source": "https://commons.wikimedia.org/wiki/File:Phuket,_Holiday_Inn_Resort_Phuket_Busakorn_Wing_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
   }
 }
