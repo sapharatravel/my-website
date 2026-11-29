@@ -1714,6 +1714,48 @@
    "w": [
     480
    ]
+  },
+  "guides/hotel-spinola-aerial.webp": {
+   "full": 960,
+   "h": 540,
+   "w": [
+    480
+   ]
+  },
+  "guides/hotel-balluta.webp": {
+   "full": 960,
+   "h": 540,
+   "w": [
+    480
+   ]
+  },
+  "guides/hotel-mostar-city.webp": {
+   "full": 960,
+   "h": 540,
+   "w": [
+    480
+   ]
+  },
+  "guides/hotel-laem-sing.webp": {
+   "full": 960,
+   "h": 540,
+   "w": [
+    480
+   ]
+  },
+  "guides/hotel-sarajevo-skyline.webp": {
+   "full": 960,
+   "h": 540,
+   "w": [
+    480
+   ]
+  },
+  "guides/hotel-central-park.webp": {
+   "full": 960,
+   "h": 540,
+   "w": [
+    480
+   ]
   }
  }
 }
