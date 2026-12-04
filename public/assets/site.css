@@ -3609,7 +3609,7 @@ body.home .header:not(.slim) .hsplit:focus-visible { outline-color: var(--on-dar
 .dd-directory .ddb-row { grid-template-columns: 40px minmax(0, 1fr); gap: 12px; min-height: 56px; }
 .dd-directory .ddb-row .ph { display: grid; place-items: center; width: 40px; height: 40px; }
 .dd-directory .ddb-row .country-flag { width: 24px; height: 18px; }
-.dd-directory [aria-current="page"] { background: var(--sand); }
+.dd-directory .ddb-row[aria-current="page"] { background: var(--sand); }
 .mm-directory { border-bottom: 1px solid var(--rule); }
 .mm-directory > summary { display: flex; align-items: center; justify-content: space-between; min-height: 56px; color: var(--ink); font: 600 16px/1 var(--body); list-style: none; cursor: pointer; }
 .mm-directory > summary::-webkit-details-marker { display: none; }
