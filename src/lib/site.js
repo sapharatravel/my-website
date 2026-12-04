@@ -203,6 +203,7 @@ export function footer(pg) {
     </div>
   </div>
   <div class="sf-legal">
+    <p style="grid-column: 1 / -1; order: -2;">Eligible bookings arranged through our ATOL-holding partners are ATOL protected. <a href="${pg.u("atol-and-financial-protection.html")}">Find out what’s covered</a>.</p>
     <ul aria-label="Legal">
       ${L("Privacy", "privacy.html")}${L("Cookies", "cookies.html")}${L("Booking terms", "booking-terms.html")}${L("Website terms", "website-terms.html")}${L("ATOL and financial protection", "atol-and-financial-protection.html")}</ul>
     <p>&copy; ${new Date().getFullYear()} Saphara Travel Group Ltd (STG). Saphara Travel is a trading name of Saphara Travel Group Ltd, registered in England and Wales, company number 16336079.${C.REG_OFFICE ? ` Registered office: ${esc(C.REG_OFFICE)}.` : ""}</p>
