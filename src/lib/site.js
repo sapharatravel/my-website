@@ -96,6 +96,13 @@ export function header(pg) {
     return `<a class="ddb-row" href="${pg.u(path)}"${current}><span class="ph">${countryFlag(pg, d.flag)}</span><span class="ddb-tx"><b>${esc(d.name)}</b>${country}</span></a>`;
   }).join("");
   const allDestinations = `<a class="dd-all" href="${destIndex}">See all destinations${ARROW}</a>`;
+  const guidesIndex = "guides/index.html";
+  const guideLinks = C.GUIDES.map((g) => {
+    const path = "guides/" + g.slug + ".html";
+    const current = pg.path === path ? ' aria-current="page"' : "";
+    return `<a class="ddb-row" href="${pg.u(path)}"${current}><span class="ph"><img src="${pg.img("guides/" + g.img)}" alt="" width="40" height="40" loading="lazy" decoding="async"></span><span class="ddb-tx"><b>${esc(g.name)}</b></span></a>`;
+  }).join("");
+  const allGuides = `<a class="dd-all" href="${pg.u(guidesIndex)}"${pg.path === guidesIndex ? ' aria-current="page"' : ""}>See all guides${ARROW}</a>`;
   const chevron = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
   const pl = planLink(pg), dp = pl === "#enquire" ? " data-plan" : "";
   return `<a class="skip" href="#main">Skip to content</a>
@@ -111,12 +118,18 @@ export function header(pg) {
         <div class="dd"><button class="nl dd-btn" type="button" aria-expanded="false" aria-controls="tripsMenu">Trips${chevron}</button>
         ${ddPanel}</div>
         <div class="dd"><button class="nl dd-btn" type="button" aria-expanded="false" aria-controls="destinationsMenu">Destinations${chevron}</button>
-          <div class="dd-panel ddb dd-destinations" id="destinationsMenu" role="region" aria-label="Destinations">
+          <div class="dd-panel ddb dd-directory" id="destinationsMenu" role="region" aria-label="Destinations">
             ${destLinks}
             <div class="ddb-foot">${allDestinations}</div>
           </div>
         </div>
-        <a class="nl" href="${pg.u("guides/index.html")}">Guides</a><a class="nl" href="${pg.u("why-saphara.html")}">Why Saphara</a>
+        <div class="dd"><button class="nl dd-btn" type="button" aria-expanded="false" aria-controls="guidesMenu">Guides${chevron}</button>
+          <div class="dd-panel ddb dd-directory" id="guidesMenu" role="region" aria-label="Guides">
+            ${guideLinks}
+            <div class="ddb-foot">${allGuides}</div>
+          </div>
+        </div>
+        <a class="nl" href="${pg.u("why-saphara.html")}">Why Saphara</a>
       </nav>
       <a class="hwa" href="${waMark("header")}" aria-label="WhatsApp us">${waGlyph("")}</a>
       <a class="split hsplit" href="${pl}"${dp}><span class="split-label">Plan my trip</span><span class="split-arrow">${ARROW}</span></a>
@@ -129,11 +142,15 @@ export function header(pg) {
   <nav aria-label="Menu">
     <a class="mm-pc" href="${pg.u("price-check.html")}"><span class="mm-tag">Free</span> Price check</a>
     <div class="mm-trips"><span>Trips</span><div class="mm-sub">${C.TRIPS.map(([s2, n2, img2, [a2, b2]]) => mmTrip(pg.u("trips/" + s2 + ".html"), pg.img("thumb-" + img2), n2, a2 + " " + b2)).join("")}${(C.MENU_EXTRA || []).map((m) => mmTrip(pg.u(m.href), pg.img(m.thumb), m.name, m.lines[0] + " " + m.lines[1])).join("")}</div></div>
-    <details class="mm-destinations">
+    <details class="mm-directory">
       <summary>Destinations${chevron}</summary>
-      <div class="dd-destinations">${destLinks}<div class="ddb-foot">${allDestinations}</div></div>
+      <div class="dd-directory">${destLinks}<div class="ddb-foot">${allDestinations}</div></div>
     </details>
-    <a href="${pg.u("guides/index.html")}">Guides</a><a href="${pg.u("why-saphara.html")}">Why Saphara</a>
+    <details class="mm-directory">
+      <summary>Guides${chevron}</summary>
+      <div class="dd-directory">${guideLinks}<div class="ddb-foot">${allGuides}</div></div>
+    </details>
+    <a href="${pg.u("why-saphara.html")}">Why Saphara</a>
   </nav>
   <div class="mm-actions"><a class="textlink" href="${waMark("menu")}">${waGlyph()}WhatsApp us</a><a class="split" href="${pl}"${dp}><span class="split-label">Plan my trip</span><span class="split-arrow">${ARROW}</span></a></div>
 </div>`;
