@@ -1579,7 +1579,7 @@ body { font-feature-settings: "cv11" 1; } /* single-storey a: a touch warmer nex
 .sf-legal li a { display: inline-flex; min-height: 44px; align-items: center; text-decoration: none; }
 .sf .sf-legal p { max-width: 46em; }
 @media (min-width: 1024px) {
-  .sf .sf-legal p:has(a[href$="atol-and-financial-protection.html"]) { max-width: none; }
+  .sf .sf-legal p:has(a[href*="atol-and-financial-protection"]) { max-width: none; }
 }
 @media (max-width: 767px) {
   .sf-closer { font-size: 32px; }
