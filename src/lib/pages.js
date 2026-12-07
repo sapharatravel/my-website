@@ -1,5 +1,5 @@
 // Page bodies, ported from build() in tools/build_site.py. Each function returns { path, title, desc, hero, og, body }.
-import { assetV, C, Page, WA, WA_BASE, ARROW, waMark, IG, SITE, ORG_ID, cleanPath, esc, waGlyph, split, planLink, crumbs, beats, photoHero, shareBtn, pageHead, crumbBar, band, intro, why, rustPanel, chips, faq, cta, tripCard, countryFlag, destCard, placeCard, gcard, ico, igStrip, srcsetFor } from "./site.js";
+import { assetV, C, Page, WA, waHref, ARROW, waMark, IG, SITE, ORG_ID, cleanPath, esc, waGlyph, split, planLink, crumbs, beats, photoHero, shareBtn, pageHead, crumbBar, band, intro, why, rustPanel, chips, faq, cta, tripCard, countryFlag, destCard, placeCard, gcard, ico, igStrip, srcsetFor } from "./site.js";
 import GUIDE_WA from "../data/guide-whatsapp.json";
 import GUIDE_HOTELS from "../data/guide-hotels.json";
 import GUIDE_HOTEL_PHOTOS from "../data/guide-hotel-photos.json";
@@ -354,7 +354,7 @@ function guideHotelCards(pg, hotels) {
         </span>`;
       photoCredit = `<p class="guide-hotel-credit">Photo by <a href="${esc(source)}">${esc(author)}</a> · <a href="${esc(licenseUrl)}">${esc(license)}</a> · Cropped and colour-graded</p>`;
     }
-    const enquiry = WA_BASE + "?text=" + encodeURIComponent(`Salaams, could you help me plan a stay at ${name} in ${area}?`);
+    const enquiry = waHref(pg.path, "hotel", `Salaams, could you help me plan a stay at ${name} in ${area}?`);
     const officialLink = official
       ? `<a class="guide-reference" href="${esc(official)}" aria-label="Official site for ${esc(name)}">Official hotel site</a>`
       : `<a class="textlink" href="${planLink(pg)}">Plan this trip</a>`;

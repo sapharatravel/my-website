@@ -29,8 +29,7 @@ export function waOpener(path, spot) {
   if (path === "price-check.html") return "Salaams, could you do a price check on a hotel I've found?";
   return "Salaams, I'm planning a trip and would like some help.";
 }
-export function waHref(path, spot) {
-  const opener = waOpener(path, spot);
+export function waHref(path, spot, opener = waOpener(path, spot)) {
   const source = ["help", "faq", "guide"].includes(spot) ? null : cleanPath(path, "");
   return WA_BASE + "?text=" + encodeURIComponent(source ? `${opener}\n\nWebsite page: ${source}` : opener);
 }
