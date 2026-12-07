@@ -210,6 +210,7 @@ window.UK_AIRPORTS = [
     if (s.notes.trim()) L.push("Notes: " + s.notes.trim().replace(/\s*\n+\s*/g, " "));
     L.push("");
     L.push("Ref: " + s.ref);
+    if (window.sapharaEnquirySource) L.push("Website page: " + window.sapharaEnquirySource());
     return L.join("\n");
   }
   function waUrl(s) { return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(message(s)); }

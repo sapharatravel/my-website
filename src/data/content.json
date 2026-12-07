@@ -566,7 +566,122 @@
         "beach-and-island"
       ],
       "city": "Langkawi",
-      "title": "Muslim-friendly Langkawi holidays and villas | Saphara Travel"
+      "title": "Muslim-friendly Langkawi holidays and villas | Saphara Travel",
+      "page": {
+        "areas": {
+          "head": [
+            "Where to stay",
+            "in Langkawi."
+          ],
+          "intro": "Choose between a beach with restaurants close by and a quieter resort where you’ll spend more time on site.",
+          "items": [
+            {
+              "name": "Pantai Cenang",
+              "where": "Southwest coast",
+              "best": "Restaurants and a livelier beach",
+              "line": "Start here if you want places to eat and things to do within easy reach.",
+              "note": "Ask us to check the room location if you’d prefer some space from the busier part of the beach."
+            },
+            {
+              "name": "Pantai Tengah",
+              "where": "South of Cenang",
+              "best": "A quieter beach near Cenang",
+              "line": "A good middle ground if you want a calmer base with the option to head into Cenang for dinner.",
+              "note": "Check how you’ll get to the restaurants you’d like to try, especially in the evening."
+            },
+            {
+              "name": "Tanjung Rhu",
+              "where": "Northern coast",
+              "best": "A slower resort stay",
+              "line": "Consider this part of the island if you’d rather spend more of the day at the resort and plan a few outings.",
+              "note": "If you expect to eat at the resort most nights, ask what halal meals are available across its restaurants."
+            }
+          ],
+          "foot": "Explore the island’s beach areas with <a class=\"textlink\" href=\"https://ebrochures.malaysia.travel/en/islands-and-beaches/langkawi-kedah/\">Tourism Malaysia</a>."
+        },
+        "week": {
+          "head": [
+            "A week in Malaysia."
+          ],
+          "intro": "A sample six-night trip with two nights in <a class=\"textlink\" href=\"/destinations/kuala-lumpur\">Kuala Lumpur</a> and four in Langkawi. Add a night on the island if you prefer a slower pace.",
+          "days": [
+            [
+              1,
+              "Arrive in Kuala Lumpur",
+              [
+                "Check in and keep the first evening flexible after the flight."
+              ]
+            ],
+            [
+              2,
+              "Explore Kuala Lumpur",
+              [
+                "Spend time around KLCC or the old town. Plan meals and prayer stops around the area you choose."
+              ]
+            ],
+            [
+              3,
+              "Fly to Langkawi",
+              [
+                "Allow time for the airport transfer in Kuala Lumpur, then settle into your beach hotel or pool villa."
+              ]
+            ],
+            [
+              4,
+              "Keep a day for the beach",
+              [
+                "Get to know the resort and take the day at your own pace."
+              ]
+            ],
+            [
+              5,
+              "See Langkawi from above",
+              [
+                "Consider the SkyCab if conditions suit, with time for lunch or a stop at Pantai Kok."
+              ]
+            ],
+            [
+              6,
+              "Choose one more outing",
+              [
+                "Try a mangrove trip or keep the day free for the pool and beach."
+              ]
+            ],
+            [
+              7,
+              "Head home",
+              [
+                "Allow enough time for the connection in Kuala Lumpur before travelling onwards."
+              ]
+            ]
+          ]
+        },
+        "tips": {
+          "head": [
+            "What to check",
+            "before booking."
+          ],
+          "items": [
+            [
+              "hotel",
+              "Private pools",
+              [
+                "Ask whether the exact villa’s pool can be seen from nearby rooms, paths or balconies.",
+                "Check whether the privacy applies to the pool itself and the seating around it."
+              ]
+            ],
+            [
+              "halal",
+              "Halal dining and prayer",
+              [
+                "Ask which restaurants serve halal meals and whether you need to request them in advance.",
+                "Check where alcohol is served and whether there is a prayer room or a mosque within easy reach."
+              ]
+            ]
+          ]
+        },
+        "cta": "Tell us your dates and whether you’d prefer a beach hotel, a private pool villa or a Kuala Lumpur stopover. We’ll compare the options with you."
+      }
     },
     {
       "slug": "maldives",
@@ -886,9 +1001,9 @@
       "trip": "Hotel only",
       "img": "page-hero-hotels",
       "alt": "A bright hotel suite with a sea view",
-      "title": "Hotel bookings and price checks | Saphara Travel",
-      "desc": "Already booked your flights? We book the hotel, transfers and tours around them, and we'll compare any hotel price you've found, like for like.",
-      "lead": "Already booked your flights? We'll book the hotel, the transfer and the tours around them. Found a hotel yourself? Send it over: second opinions are free.",
+      "title": "Muslim-friendly hotels and hotel-only bookings | Saphara Travel",
+      "desc": "Book Muslim-friendly hotels around flights you’ve already arranged. We check halal dining, prayer options and privacy, and offer a free like-for-like price check.",
+      "lead": "Already booked your flights? We can arrange your hotel, check halal dining, prayer options and privacy, and compare a price you’ve found.",
       "arrange": [
         [
           "hotel",
@@ -927,7 +1042,10 @@
         "Cancellation terms",
         "Transfers",
         "Resort fees",
-        "Deposits"
+        "Deposits",
+        "Halal dining at the hotel",
+        "Prayer facilities or nearby mosques",
+        "Room and pool privacy"
       ],
       "dests": [
         "makkah-and-madinah",
@@ -1287,8 +1405,8 @@
       "Hotel Only",
       "st-hotel-suite.webp",
       [
-        "Got your flights?",
-        "We'll do the rest."
+        "Muslim-friendly",
+        "hotel stays."
       ]
     ],
     [
@@ -1311,7 +1429,7 @@
     "destinations/dubai.html": "Beach resorts and city hotels in Dubai, about seven hours direct from Manchester, with quieter Ras Al Khaimah an hour up the coast.",
     "destinations/oman.html": "Mountains, wadis and a calm coastline, with Muscat's mosques and souqs close by. Explore hotels in Oman, with one-stop flights from Manchester to Muscat.",
     "destinations/kuala-lumpur.html": "City hotels, mosques and markets in Malaysia's capital, about 15 hours from Manchester with one stop, and easy to pair with a few days in Langkawi.",
-    "destinations/langkawi.html": "Rainforest down to the sea, quiet beaches and pool villas in Langkawi, with Kuala Lumpur on the way. Villas compared like for like before you book.",
+    "destinations/langkawi.html": "Compare where to stay in Langkawi, what to ask about halal dining and villa privacy, and how to combine the island with Kuala Lumpur.",
     "guides/sarajevo.html": "Where to stay, eat halal and pray in Sarajevo and Mostar, plus day trips, a suggested route and what to try, from our own trip.",
     "guides/malta.html": "Where to stay, hotels, halal food around Sliema and St Julian's, things to do, Gozo and Comino, and the mosque in Paola, from our own trip.",
     "guides/phuket.html": "Where to stay in Phuket, halal food from Patong to Phuket Town and Rawai, island trips, viewpoints and night markets, with the details to check before you go."
@@ -1329,7 +1447,7 @@
     "honeymoons": 3.9,
     "beach-and-island": 5,
     "family-holidays": 7.1,
-    "hotels": 7.6,
+    "hotels": 4.1,
     "business": 4.5
   },
   "GUIDE_BODY": {
