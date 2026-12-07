@@ -192,7 +192,10 @@ export function tripPage(slug) {
   if (slug === "business") body += business.replace('id="business"', 'id="business-service"').replace(/<h2 class="display d-l"[^>]*>[\s\S]*?<\/h2>\s*/, '<h2 class="sr-only">What we handle</h2>').split('src="img/').join('src="' + pg.img(""));
   else body += band("white", rustPanel(pg, "What we arrange", heads[0], "Tell us what you'd like us to handle. We book it, confirm the details with the hotel and stay on WhatsApp while you're away.", rimg, ralt, t.arrange));
   if (slug === "hotels") body += moreThanBooking("white continue");
-  body += band("sand", `<div class="split-cols"><div class="intro sticky-col"><h2 class="display d-l">${beats(heads[1])}</h2><p>Every hotel is different, so we ask, and we tell you plainly what we find.</p></div><div class="rv">${chips(t.checks)}</div></div>`);
+  const priceCheckLink = slug === "hotels"
+    ? `<p><a class="textlink" href="${pg.u("price-check.html")}">Get a free hotel price check <span aria-hidden="true">→</span></a></p>`
+    : "";
+  body += band("sand", `<div class="split-cols"><div class="intro sticky-col"><h2 class="display d-l">${beats(heads[1])}</h2><p>Every hotel is different, so we ask, and we tell you plainly what we find.</p>${priceCheckLink}</div><div class="rv">${chips(t.checks)}</div></div>`);
   const destinationTitle = honeymoon ? ["Compare honeymoon", "destinations."] : heads[2];
   const destinationIntro = honeymoon ? "<p>Tell us your dates, budget and what you’d like us to check. We’ll suggest hotels that fit.</p>" : "";
   const destinationLink = honeymoon
@@ -414,6 +417,10 @@ export function guidePage(slug) {
     prose += `<h2 id="${guideSectionId(h)}">${h}</h2>` + (p ? `<p>${p}</p>` : "");
     if (h === GUIDE_HOTEL_HEADING) {
       prose += guideHotelCards(pg, items);
+      if (slug === "malta") {
+        const hotelEnquiry = pg.u("plan-my-trip.html") + "?dest=Malta&amp;trip=Hotel+only";
+        prose += `<p><a class="textlink" href="${hotelEnquiry}">Get help choosing a hotel in Malta <span aria-hidden="true">→</span></a></p>`;
+      }
     } else if (items.length) {
       const rows = items.map(([name, detail, href]) => {
         const label = href ? `<a class="guide-reference" href="${esc(href)}">${esc(name)}</a>` : name;
@@ -430,7 +437,8 @@ export function guidePage(slug) {
     }
   }
   prose += '<p class="small-print">Details change, so check opening times, menus and halal status before you travel.</p></div>';
-  const side = `<div class="sticky-col"><p class="updated">Updated <time datetime="${GUIDE_UPDATED[0]}">${GUIDE_UPDATED[1]}</time></p>${jump}<div class="actions" style="margin-top:var(--s-24);flex-direction:column;align-items:flex-start">${split("Plan this trip", planLink(pg))}${GUIDE_WA[slug] ? `<a class="textlink" href="https://api.whatsapp.com/send?text=${encodeURIComponent(GUIDE_WA[slug])}" target="_blank" rel="noopener">${waGlyph()}Send this guide to my WhatsApp <span aria-hidden="true">→</span></a>` : `<a class="textlink" href="${waMark("guide")}">${waGlyph()}Get this guide on WhatsApp <span aria-hidden="true">→</span></a>`}</div></div>`;
+  const guidePlanLink = planLink(pg) + (slug === "malta" ? "?dest=Malta" : "");
+  const side = `<div class="sticky-col"><p class="updated">Updated <time datetime="${GUIDE_UPDATED[0]}">${GUIDE_UPDATED[1]}</time></p>${jump}<div class="actions" style="margin-top:var(--s-24);flex-direction:column;align-items:flex-start">${split("Plan this trip", guidePlanLink)}${GUIDE_WA[slug] ? `<a class="textlink" href="https://api.whatsapp.com/send?text=${encodeURIComponent(GUIDE_WA[slug])}" target="_blank" rel="noopener">${waGlyph()}Send this guide to my WhatsApp <span aria-hidden="true">→</span></a>` : `<a class="textlink" href="${waMark("guide")}">${waGlyph()}Get this guide on WhatsApp <span aria-hidden="true">→</span></a>`}</div></div>`;
   body += band("white continue", `<div class="split-cols">${side}${prose}</div>`);
   body += band("sand", intro(["More guides."]) + '<div class="gcards" style="margin-top:var(--intro-content)">' + C.GUIDES.filter((x) => x.slug !== slug).map((x) => gcard(pg, x)).join("") + "</div>");
   const title = `${headline} | Saphara Travel`;

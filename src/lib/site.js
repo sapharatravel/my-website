@@ -9,8 +9,7 @@ import IMGS from "../data/img-sizes.json";
 
 export const PROTOTYPE = false; // true keeps every page out of search engines; false is the live build (set 14 Nov 2026 for launch)
 export const WA_BASE = "https://wa.me/447887353457";
-// WhatsApp openers (16 Nov 2026, Huzaifa): every plain WhatsApp button opens one short, natural line that fits the page,
-// (21 Nov 2026: the page and button tag was removed at Huzaifa's request; the forms keep their own filled-in message and STG ref).
+// WhatsApp openers use one short, natural line that fits the page. New enquiries also carry the public page path.
 // In the markup a button links to waMark("spot"); waLinks() in Base.astro swaps it for the real link once the page is known.
 export const waMark = (spot) => WA_BASE + "?wa=" + spot;
 const WA_TRIP = { honeymoons: "a honeymoon", "beach-and-island": "a beach or island holiday", "family-holidays": "a family holiday", "multi-city": "a multi-city trip", hotels: "a hotel stay" };
@@ -30,8 +29,11 @@ export function waOpener(path, spot) {
   if (path === "price-check.html") return "Salaams, could you do a price check on a hotel I've found?";
   return "Salaams, I'm planning a trip and would like some help.";
 }
-// 21 Nov 2026 (Huzaifa): the page and button tag after the message was removed; the opener itself says what the chat is about
-export const waHref = (path, spot) => WA_BASE + "?text=" + encodeURIComponent(waOpener(path, spot));
+export function waHref(path, spot) {
+  const opener = waOpener(path, spot);
+  const source = ["help", "faq", "guide"].includes(spot) ? null : cleanPath(path, "");
+  return WA_BASE + "?text=" + encodeURIComponent(source ? `${opener}\n\nWebsite page: ${source}` : opener);
+}
 export const waLinks = (html, path) => html.replace(/https:\/\/wa\.me\/447887353457\?wa=([a-z0-9-]+)/g, (m, spot) => waHref(path, spot).replace(/&/g, "&amp;"));
 export const WA = waMark("link"); // fallback spot; most buttons pass their own
 export const ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>';

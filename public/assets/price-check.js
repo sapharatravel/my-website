@@ -28,6 +28,7 @@
     if (v("pc-room") || v("pc-board")) L.push((v("pc-room") ? "Room: " + v("pc-room") : "") + (v("pc-room") && v("pc-board") ? " · " : "") + (v("pc-board") ? "Board: " + v("pc-board") : ""));
     L.push("Price found: " + money("GBP", v("pc-price")) + (v("pc-where") ? " on " + v("pc-where") : ""));
     L.push("I'll send a screenshot in this chat.");
+    if (window.sapharaEnquirySource) L.push("Website page: " + window.sapharaEnquirySource());
     return L.join("\n");
   }
   f.addEventListener("submit", function (e) {

@@ -3,6 +3,18 @@
 (function () {
   var root = document.documentElement, reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   root.classList.add("js");
+
+  // Attribute form enquiries to the previous site page when available. Keep only the public path.
+  window.sapharaEnquirySource = function () {
+    var current = location.pathname.replace(/\/index\.html$/, "/").replace(/\.html$/, "");
+    if (!document.referrer) return current;
+    var previous = new URL(document.referrer);
+    var path = previous.pathname.replace(/\/index\.html$/, "/").replace(/\.html$/, "");
+    if (previous.origin === location.origin && path.length <= 80 && /^\/(?:[a-z0-9-]+(?:\/[a-z0-9-]+)*\/?)?$/.test(path)) {
+      return path;
+    }
+    return current;
+  };
   /* 21 Nov 2026 (Huzaifa): iOS Safari can ring a heading that the form focuses by script after a tap.
      While the last input was a pointer, those headings get no outline; any key press brings keyboard focus styles back. */
   document.addEventListener("pointerdown", function () { root.classList.add("pointer-input"); }, true);
