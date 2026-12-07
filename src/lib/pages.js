@@ -171,11 +171,21 @@ export function tripsIndex() {
   return { path: pg.path, title: "Trips we arrange | Saphara Travel", desc: "Honeymoons, beach and island holidays, family trips, multi-city trips, hotel-only stays and business travel, booked and looked after on WhatsApp.", hero: true, body };
 }
 
+const HONEYMOON_DESTINATION_NOTES = {
+  zanzibar: "For a quiet beach stay with a day in Stone Town. Ask us to check halal dining and whether a villa pool is overlooked.",
+  langkawi: "For a rainforest pool villa and a beach break, with the option to add Kuala Lumpur. We check pool privacy and halal dining at the hotel.",
+  oman: "For couples who want time by the coast and trips into the mountains. We can compare Muscat hotels and beach resorts and check dining and prayer options.",
+};
+
 export function tripPage(slug) {
   const t = C.TRIP_PAGES[slug];
   const pg = new Page(`trips/${slug}.html`);
-  const tl = C.TRIPS.find((x) => x[0] === slug)[3];
-  let body = photoHero(pg, t.img, t.alt, tl, t.lead, t.btn, "", C.FIT[slug]);
+  const honeymoon = slug === "honeymoons";
+  const tl = honeymoon ? ["Muslim-friendly", "honeymoons."] : C.TRIPS.find((x) => x[0] === slug)[3];
+  const lead = honeymoon
+    ? "Tell us what matters to you. We check halal dining, where alcohol is served and whether your villa or pool is overlooked."
+    : t.lead;
+  let body = photoHero(pg, t.img, t.alt, tl, lead, t.btn, "", C.FIT[slug]);
   body += crumbBar(pg, [["Trips", "trips/index.html"], [t.name, `trips/${slug}.html`]]);
   const [rimg, ralt] = C.RPIMG[slug];
   const heads = C.TRIP_HEADS[slug];
@@ -183,7 +193,15 @@ export function tripPage(slug) {
   else body += band("white", rustPanel(pg, "What we arrange", heads[0], "Tell us what you'd like us to handle. We book it, confirm the details with the hotel and stay on WhatsApp while you're away.", rimg, ralt, t.arrange));
   if (slug === "hotels") body += moreThanBooking("white continue");
   body += band("sand", `<div class="split-cols"><div class="intro sticky-col"><h2 class="display d-l">${beats(heads[1])}</h2><p>Every hotel is different, so we ask, and we tell you plainly what we find.</p></div><div class="rv">${chips(t.checks)}</div></div>`);
-  body += band("white", '<div class="dest-head"><div class="intro"><h2 class="display d-l">' + beats(heads[2]) + '</h2></div><a class="textlink" href="' + pg.u("destinations/index.html") + '">All destinations <span aria-hidden="true">→</span></a></div><div class="dests">' + t.dests.map((s) => destCard(pg, D[s])).join("") + "</div>");
+  const destinationTitle = honeymoon ? ["Compare honeymoon", "destinations."] : heads[2];
+  const destinationIntro = honeymoon ? "<p>Tell us your dates, budget and what you’d like us to check. We’ll suggest hotels that fit.</p>" : "";
+  const destinationLink = honeymoon
+    ? `<a class="textlink" href="${pg.u("plan-my-trip.html")}?trip=Honeymoon">Plan a honeymoon <span aria-hidden="true">→</span></a>`
+    : `<a class="textlink" href="${pg.u("destinations/index.html")}">All destinations <span aria-hidden="true">→</span></a>`;
+  const destinationNotes = honeymoon
+    ? `<dl class="facts rv" style="margin-top:var(--intro-content)">${t.dests.map((s) => `<div><dt>${D[s].name}</dt><dd>${HONEYMOON_DESTINATION_NOTES[s]}</dd></div>`).join("")}</dl>`
+    : "";
+  body += band("white", `<div class="dest-head"><div class="intro"><h2 class="display d-l">${beats(destinationTitle)}</h2>${destinationIntro}</div>${destinationLink}</div>${destinationNotes}<div class="dests">${t.dests.map((s) => destCard(pg, D[s])).join("")}</div>`);
   if (t.resorts) body += band("sand", '<div class="intro"><h2 class="display d-l">' + beats(["Resorts", "we've booked before."]) + '</h2><p>Island resorts our clients have stayed in, compared like for like before anyone books.</p></div><div class="dests" style="margin-top:var(--intro-content)">' + C.RESORT_PLACES.filter((x) => !t.dests.includes(x.slug)).map((x) => placeCard(pg, x)).join("") + "</div>");
   body += band("white continue", `<div class="split-cols"><div class="intro"><h2 class="display d-l">${t.name.length < 12 ? beats([t.name + " questions."]) : beats(["Questions."])}</h2><p>Anything else? <a class="textlink" href="${waMark("faq")}">${waGlyph()}Ask us on WhatsApp <span aria-hidden="true">→</span></a></p></div>${faq(t.faq)}</div>`);
   let close = cta(pg, t.cta, "Tell us roughly when and where, and we'll come back with two or three options compared like for like.", t.btn, { cls: "white continue", trip: t.trip });
@@ -192,7 +210,10 @@ export function tripPage(slug) {
   // 21 Nov 2026: one real review and the Trustpilot line before the closing card, so every trip page has proof (it had none)
   body += heroProof(pg).replace('class="band white proof-band"', 'class="band sand proof-band"');
   body += close;
-  return { path: pg.path, title: t.title, desc: t.desc, hero: true, body };
+  const desc = honeymoon
+    ? "Plan a Muslim-friendly honeymoon from the UK. Compare Zanzibar, Langkawi and Oman, with halal dining and villa or pool privacy checked before you book."
+    : t.desc;
+  return { path: pg.path, title: t.title, desc, hero: true, body };
 }
 
 // ---------- destinations ----------
