@@ -158,7 +158,7 @@ export function home() {
     payLaterHome, homeDestinationPhotos(destinations), howHome,
     faqTeaser,
     moreCards(pg).replace('class="band white more-band"', 'class="band sand more-band"'))) + "\n" + finalCta;
-  return { path: pg.path, title: "Muslim-friendly holidays from the UK | Saphara Travel", desc: "Muslim-friendly holidays and honeymoons, arranged by a Muslim-owned UK travel company. Find hotels, plan your trip and get personal support from our team on WhatsApp.", hero: true, body };
+  return { path: pg.path, title: "Muslim-friendly holidays from the UK | Saphara Travel", desc: "Plan Muslim-friendly holidays from the UK with Saphara Travel. We arrange halal-friendly honeymoons, hotel and resort stays, and tailor-made trips.", hero: true, body };
 }
 
 // ---------- trips ----------
